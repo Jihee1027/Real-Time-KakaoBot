@@ -1,2 +1,0 @@
-[2025-12-15 17:20:56] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
-[2025-12-16 09:41:38] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped

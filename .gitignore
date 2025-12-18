@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+real_time_kakaobot/logs/
+
+# Environment / secrets
+.env
+*.json
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,8 +1,0 @@
-[2025-12-08 16:58:07] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
-[2025-12-08 16:58:07] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
-[2025-12-08 16:58:07] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: 
-[2025-12-08 16:58:07] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: 김지희 (Jihee Kim)
-[2025-12-08 16:58:07] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: 김지희 (Jihee Kim) 2025-12-08
-[2025-12-08 16:58:08] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: YH
-[2025-12-08 16:58:08] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 3 KakaoTalk windows
-[2025-12-08 16:58:09] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
