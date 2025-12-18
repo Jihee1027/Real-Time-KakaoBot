@@ -1,0 +1,52 @@
+{
+  "cathode": [
+    {
+      "lot_id": "8ELH32NC08",
+      "line_name": "S8)Assy #03",
+      "equipment_name": "NND (C) #2",
+      "prod_name": "Cathode Notched Pancake ECE1592F1-01-A02 1592 P A",
+      "prod_id": "ANPCA2608A",
+      "model_id": "ECE1592F1-01-A02",
+      "wip_date": "2025-12-17 15:26",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    }
+  ],
+  "anode": [
+    {
+      "lot_id": "8ELH54NA09",
+      "line_name": "S8)Assy #05",
+      "equipment_name": "NND (A) #7",
+      "prod_name": "Anode Notched Pancake ECE1592F1-01-E00 1592 P A",
+      "prod_id": "ANPAN2761A",
+      "model_id": "ECE1592F1-01-E00",
+      "wip_date": "2025-12-17 14:44",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    },
+    {
+      "lot_id": "8ELH35NA07",
+      "line_name": "S8)Assy #03",
+      "equipment_name": "NND (A) #2",
+      "prod_name": "Anode Notched Pancake ECE1592F1-01-A01 1592 P A",
+      "prod_id": "ANPAN2182A",
+      "model_id": "ECE1592F1-01-A01",
+      "wip_date": "2025-12-17 15:37",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    },
+    {
+      "lot_id": "8ELH36NA06",
+      "line_name": "S8)Assy #03",
+      "equipment_name": "NND (A) #3",
+      "prod_name": "Anode Notched Pancake ECE1592F1-01-A01 1592 P A",
+      "prod_id": "ANPAN2182A",
+      "model_id": "ECE1592F1-01-A01",
+      "wip_date": "2025-12-17 15:31",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    }
+  ],
+  "timestamp": "2025-12-17T15:55:59.866774",
+  "total": 4
+}

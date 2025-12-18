@@ -1,0 +1,11 @@
+{
+    "save_logs_to_file": true,
+    "log_level": "debug", 
+    "log_file_path": "logs/runtime_logs.txt",
+    "show_verbose_logs": true,
+    "email_fetcher_config": {
+        "email": "lgesmivisionautomated@gmail.com",
+        "password": "nuwm bbco vmso lngs",
+        "server": "imap.gmail.com"
+    }
+}

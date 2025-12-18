@@ -1,0 +1,29 @@
+{
+  "cathode": [],
+  "anode": [
+    {
+      "lot_id": "8ELG52NC13",
+      "line_name": "S8)Assy #05",
+      "equipment_name": "NND (C) #8",
+      "prod_name": "Cathode Notched Pancake ECE1592F1-01-E00 1592 P A",
+      "prod_id": "ANPCA2783A",
+      "model_id": "ECE1592F1-01-E00",
+      "wip_date": "2025-12-16 19:46",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    },
+    {
+      "lot_id": "8ELG51NC08",
+      "line_name": "S8)Assy #05",
+      "equipment_name": "NND (C) #7",
+      "prod_name": "Cathode Notched Pancake ECE1592F1-01-E00 1592 P A",
+      "prod_id": "ANPCA2783A",
+      "model_id": "ECE1592F1-01-E00",
+      "wip_date": "2025-12-16 19:07",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    }
+  ],
+  "timestamp": "2025-12-16T19:58:04.947507",
+  "total": 2
+}

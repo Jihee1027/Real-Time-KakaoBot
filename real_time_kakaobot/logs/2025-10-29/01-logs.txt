@@ -1,0 +1,126 @@
+[2025-10-29 01:22:27] [INFO] [src.runner.runner.run] Runner started
+[2025-10-29 01:22:27] [INFO] [src.runner.runner.run] Runner finished
+[2025-10-29 01:23:20] [INFO] [src.runner.runner.run] Runner started
+[2025-10-29 01:23:20] [INFO] [src.services.data_fetcher.data_fetch_service.fetch_email_data] Fetching email with subject: Notching Summary from sender: junyoungbae@lgensol.com
+[2025-10-29 01:23:21] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:23:22] [INFO] [src.runner.runner.run] Runner finished
+[2025-10-29 01:24:08] [INFO] [src.runner.runner.run] App Starting...
+[2025-10-29 01:24:08] [INFO] [src.services.data_fetcher.data_fetch_service.fetch_email_data] Fetching email with subject: Notching Summary from sender: junyoungbae@lgensol.com
+[2025-10-29 01:24:09] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:24:10] [INFO] [src.runner.runner.run] App successfully finished
+[2025-10-29 01:24:24] [INFO] [src.runner.runner.run] App Starting...
+[2025-10-29 01:24:26] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:24:26] [INFO] [src.runner.runner.run] App successfully finished
+[2025-10-29 01:25:13] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:25:14] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:25:15] [INFO] [src.runner.runner.run] App successfully finished
+[2025-10-29 01:25:43] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:25:44] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:25:44] [INFO] [src.runner.runner.run] *********** App successfully finished **********
+[2025-10-29 01:26:13] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:26:15] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:26:15] [INFO] [src.runner.runner.run] Fetched Data: {'subject': '[Auto] Notching Summary - 2025-08-27 01:54', 'text': '📊 Notching Result Summary 2025-08-27 01:54\r\n\r\n\r\n*Cathode\r\nNND (C) #01  7377 (target: 9597)\r\nNND (C) #02  8364 (target: 9597)\r\nNND (C) #03  6737 (target: 9597)\r\nNND (C) #04  7142 (target: 9597)\r\nNND (C) #05  518 (target: 9597)\r\nNND (C) #05  2486 (target: 9597)\r\nNND (C) #06  1936 (target: 9597)\r\nTotal Cathode: 34560 (target: 57582)\r\nCathode daily Target: 69100\r\nAnode\r\nNND (A) #01  5984 (target: 9597)\r\nNND (A) #01  741 (target: 9597)\r\nNND (A) #02  2403 (target: 9597)\r\nNND (A) #03  4835 (target: 9597)\r\nNND (A) #03  593 (target: 9597)\r\nNND (A) #04  5633 (target: 9597)\r\nNND (A) #04  1019 (target: 9597)\r\nNND (A) #05  6531 (target: 9597)\r\nNND (A) #06  5298 (target: 9597)\r\nTotal Anode: 33037 (target: 57582)\r\nAnode daily Target: 69100\r\n*\r\n\r\n\r\n________________________________\r\n\r\n[https://bigfiles.lgensol.com/eWFM/Logo/LGensol_logo.png]\r\n\r\n[https://bigfiles.lgensol.com/eWFM/Logo/customerService_new_ko.png]<https://www.lgensol.com/kr/customerInconvenience> [https://bigfiles.lgensol.com/eWFM/Logo//customerService_new_en.png] <https://www.lgensol.com/en/customerInconvenience>  [https://bigfiles.lgensol.com/eWFM/Logo//customerService_new_zh.png] <https://www.lgensol.com/cn/customerInconvenience>\r\n________________________________\r\n\r\n본 메일 및 첨부파일은 해당 수신자에게만 공개된 내용이며 비밀정보, 법적으로 제한되거나 저작권 관련 내용이 포함되어 있을 수 있습니다. 본 메일 및 첨부파일을 무단으로 공개, 전송, 배포, 보관하는 행위 등은 금지되어 있습니다. 만약 본 메일을 잘못 전송 받았을 경우, 즉시 발신자에게 회신하고 관련 메일을 모두 삭제해 주시기 바랍니다.\r\n\r\nThis message and any attachments are intended only for the person or entity to which it is addressed.It may contain information that is confidential, privileged or legally exempt from disclosure. If you are not the intended recipient, you should not disclose, transmit, disseminate, retain or take of action in reliance upon this message. If you have received this message in error, please notify the sender immediately and delete all message and attachments.\r\n\r\n本邮件及附件只向收件人公开，可能包含公司秘密信息、收到法律限制的内容或知识产权相关内容。 禁止擅自阅览、复制、使用、分发本邮件的行为。 如非本邮件相应收件人或收到错误邮件，请立即回信并删除所有相关邮件。\r\n\r\n\r\n\r\n', 'attachment': None}
+[2025-10-29 01:26:15] [INFO] [src.runner.runner.run] *********** App successfully finished **********
+[2025-10-29 01:27:15] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:27:16] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:27:16] [INFO] [src.runner.runner.run] Fetched Data: None
+[2025-10-29 01:27:16] [INFO] [src.runner.runner.run] *********** App successfully finished **********
+[2025-10-29 01:27:52] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:29:50] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:30:15] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:30:15] [ERROR] [src.runner.runner.run] AppException occurred: ('No email found with the specified subject', None)
+[2025-10-29 01:30:38] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:30:38] [ERROR] [src.runner.runner.run] AppException occurred: ('No email found with the specified subject', None)
+[2025-10-29 01:30:49] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:30:49] [ERROR] [src.runner.runner.run] AppException occurred: ('No email found with the specified subject', None)
+[2025-10-29 01:30:49] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:33:36] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:33:36] [ERROR] [src.runner.runner.run] AppException occurred: Failed to fetch email data: ('No email found with the specified subject', None)
+[2025-10-29 01:33:36] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:34:07] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:34:07] [ERROR] [src.runner.runner.run] AppException occurred: Failed to fetch email data: 
+-> e
+[2025-10-29 01:34:07] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:34:24] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:34:24] [ERROR] [src.runner.runner.run] AppException occurred: Failed to fetch email data: 
+-> ('No email found with the specified subject', None)
+[2025-10-29 01:34:24] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:35:04] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:35:04] [ERROR] [src.runner.runner.run] AppException occurred 
+-> Failed to fetch email data: 
+-> ('No email found with the specified subject', None)
+[2025-10-29 01:35:04] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:36:20] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:36:20] [ERROR] [src.runner.runner.run] AppException occurred 
+-> Failed to fetch email data: 
+-> ('No email found with the specified subject', None)
+[2025-10-29 01:36:20] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:36:34] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:36:34] [ERROR] [src.runner.runner.run] AppException occurred 
+-> Failed to fetch email data: 
+-> ('No email found with the specified subject', Exception('Test exception'))
+[2025-10-29 01:36:34] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:37:01] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:37:01] [ERROR] [src.runner.runner.run] AppException occurred 
+-> Failed to fetch email data: 
+-> ('No email found with the specified subject', ZeroDivisionError('division by zero'))
+[2025-10-29 01:37:01] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:37:29] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:37:29] [ERROR] [src.runner.runner.run] AppException occurred 
+-> Failed to fetch email data: 
+-> No email found with the specified subject
+[2025-10-29 01:37:29] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:37:44] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:37:44] [ERROR] [src.runner.runner.run] AppException occurred 
+-> Failed to fetch email data: 
+-> ('No email found with the specified subject', ZeroDivisionError('division by zero'))
+[2025-10-29 01:37:44] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:38:08] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:38:08] [ERROR] [src.runner.runner.run] AppException occurred 
+-> DataFetchService Error : Failed to fetch email data: 
+-> ('No email found with the specified subject', ZeroDivisionError('division by zero'))
+[2025-10-29 01:38:08] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:38:28] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:38:28] [ERROR] [src.runner.runner.run] AppException occurred 
+-> ("DataFetchService Error : Failed to fetch email data: \n-> ('No email found with the specified subject', ZeroDivisionError('division by zero'))", EmailException('No email found with the specified subject', ZeroDivisionError('division by zero')))
+[2025-10-29 01:38:28] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:39:06] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:39:06] [ERROR] [src.runner.runner.run] AppException occurred 
+-> ('DataFetchService Error : Failed to fetch email data', EmailException('No email found with the specified subject', ZeroDivisionError('division by zero')))
+[2025-10-29 01:39:06] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:39:55] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:39:55] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:40:20] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:40:20] [ERROR] [src.runner.runner.run] AppException occurred 
+-> DataFetchService Error : Failed to fetch email data | Caused by: No email found with the specified subject | Caused by: division by zero
+[2025-10-29 01:40:20] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:41:03] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:41:03] [ERROR] [src.runner.runner.run] AppException occurred 
+-> DataFetchService Error : Failed to fetch email data -> No email found with the specified subject -> division by zero
+[2025-10-29 01:41:03] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:42:01] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:42:03] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:42:03] [INFO] [src.runner.runner.run] Fetched Data: None
+[2025-10-29 01:42:03] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:44:29] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:44:31] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:44:31] [INFO] [src.runner.runner.run] Fetched Data: None
+[2025-10-29 01:44:31] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:45:09] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:45:10] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:45:10] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:45:19] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:45:20] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:45:21] [INFO] [src.runner.runner.run] Fetched Data: None
+[2025-10-29 01:45:21] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:46:41] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:46:42] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:46:42] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:47:14] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:47:16] [INFO] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:47:16] [DEBUG] [src.runner.runner.run] Fetched Data: None
+[2025-10-29 01:47:16] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 01:48:03] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 01:48:05] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-08-27 01:54
+[2025-10-29 01:48:05] [DEBUG] [src.runner.runner.run] Fetched Data: None
+[2025-10-29 01:48:05] [INFO] [src.runner.runner.run] *********** App Finished **********

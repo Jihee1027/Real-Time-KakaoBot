@@ -1,0 +1,85 @@
+[2025-12-13 10:41:28] [INFO] [__main__.<module>] Starting main application with 1-minute intervals...
+[2025-12-13 10:41:28] [INFO] [__main__.<module>] Flask server and UnloaderTask will process file uploads in real-time
+[2025-12-13 10:41:28] [INFO] [__main__.<module>] ============================================================
+[2025-12-13 10:41:28] [INFO] [__main__.<module>] Running task cycle at: 2025-12-13 10:41:28
+[2025-12-13 10:41:28] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-12-13 10:41:28] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-13 10:41:28] [INFO] [src.runner.runner.run] Starting Task: Unloader Task
+[2025-12-13 10:41:28] [INFO] [src.task.unloader_task.execute_sequence] Unloader Task ready
+[2025-12-13 10:41:28] [INFO] [src.runner.runner.run] Ending Task: Unloader Task
+[2025-12-13 10:41:28] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-12-13 10:41:28] [INFO] [__main__.<module>] Waiting 60 seconds before next cycle...
+[2025-12-13 10:42:28] [INFO] [__main__.<module>] ============================================================
+[2025-12-13 10:42:28] [INFO] [__main__.<module>] Running task cycle at: 2025-12-13 10:42:28
+[2025-12-13 10:42:28] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-12-13 10:42:28] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-13 10:42:28] [INFO] [src.runner.runner.run] Starting Task: Unloader Task
+[2025-12-13 10:42:28] [INFO] [src.task.unloader_task.execute_sequence] Unloader Task ready
+[2025-12-13 10:42:28] [INFO] [src.runner.runner.run] Ending Task: Unloader Task
+[2025-12-13 10:42:28] [INFO] [src.runner.runner.run] Starting Task: Unloader Task
+[2025-12-13 10:42:28] [INFO] [src.task.unloader_task.execute_sequence] Unloader Task ready
+[2025-12-13 10:42:28] [INFO] [src.runner.runner.run] Ending Task: Unloader Task
+[2025-12-13 10:42:28] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-12-13 10:42:28] [INFO] [__main__.<module>] Waiting 60 seconds before next cycle...
+[2025-12-13 10:43:26] [INFO] [__main__.<module>] Application stopped by user (Ctrl+C)
+[2025-12-13 10:43:31] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped
+[2025-12-13 10:43:34] [INFO] [__main__.<module>] Starting main application with 1-minute intervals...
+[2025-12-13 10:43:34] [INFO] [__main__.<module>] Flask server and UnloaderTask will process file uploads in real-time
+[2025-12-13 10:43:34] [INFO] [__main__.<module>] ============================================================
+[2025-12-13 10:43:34] [INFO] [__main__.<module>] Running task cycle at: 2025-12-13 10:43:34
+[2025-12-13 10:43:34] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-12-13 10:43:34] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-13 10:43:34] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-12-13 10:43:34] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-12-13 10:43:34] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-13 10:43:36] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:02:56
+[2025-12-13 10:43:36] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-12-13 10:43:36] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-12-13 10:43:36] [INFO] [src.task.nnd_b1_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:02:56
+[2025-12-13 10:43:36] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for nnd_b1: 2025-11-21 01:02:56
+[2025-12-13 10:43:36] [INFO] [src.task.nnd_b1_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-13 10:43:36] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-12-13 10:43:36] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-12-13 10:43:36] [INFO] [src.runner.runner.run] Starting Task: NND B2 Task
+[2025-12-13 10:43:36] [INFO] [src.task.nnd_b2_task.execute_sequence] Executing NNDB2 Task Sequence
+[2025-12-13 10:43:36] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-13 10:43:37] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:02:59
+[2025-12-13 10:43:37] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-13 10:43:38] [DEBUG] [src.task.nnd_b2_task._sequence] Fetched Email Data: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-13 10:43:38] [INFO] [src.task.nnd_b2_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:02:59
+[2025-12-13 10:43:38] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for nnd_b2: 2025-11-21 01:02:59
+[2025-12-13 10:43:38] [INFO] [src.task.nnd_b2_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-13 10:43:38] [INFO] [src.task.nnd_b2_task.execute_sequence] Exiting NNDB2 Task Sequence
+[2025-12-13 10:43:38] [INFO] [src.runner.runner.run] Ending Task: NND B2 Task
+[2025-12-13 10:43:38] [INFO] [src.runner.runner.run] Starting Task: Rollpress Task
+[2025-12-13 10:43:38] [INFO] [src.task.rollpress_task.execute_sequence] Executing Rollpress Task Sequence
+[2025-12-13 10:43:38] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-13 10:43:39] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:03:01
+[2025-12-13 10:43:39] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: RP production report
+[2025-12-13 10:43:39] [DEBUG] [src.task.rollpress_task._sequence] Fetched Email Data: RP production report
+[2025-12-13 10:43:39] [INFO] [src.task.rollpress_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:03:01
+[2025-12-13 10:43:39] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for rollpress: 2025-11-21 01:03:01
+[2025-12-13 10:43:39] [INFO] [src.task.rollpress_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-13 10:43:39] [INFO] [src.task.rollpress_task.execute_sequence] Exiting Rollpress Task Sequence
+[2025-12-13 10:43:39] [INFO] [src.runner.runner.run] Ending Task: Rollpress Task
+[2025-12-13 10:43:39] [INFO] [src.runner.runner.run] Starting Task: Bobbin Task
+[2025-12-13 10:43:39] [INFO] [src.task.bobbin_task.execute_sequence] Executing Bobbin Task Sequence
+[2025-12-13 10:43:39] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-13 10:43:41] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-13 09:55:04
+[2025-12-13 10:43:41] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Stocker Status — 2025-12-13 09:55:01
+[2025-12-13 10:43:41] [DEBUG] [src.task.bobbin_task._sequence] Fetched Email Data: Stocker Status — 2025-12-13 09:55:01
+[2025-12-13 10:43:41] [INFO] [src.task.bobbin_task._sequence] 1. Email fetched with timestamp: 2025-12-13 09:55:04
+[2025-12-13 10:43:41] [DEBUG] [src.task.bobbin_task._sequence] Transformed JSON Data: 2025-12-13 09:55:04
+[2025-12-13 10:43:41] [INFO] [src.task.bobbin_task._sequence] 2. JSON data transformed with timestamp: 2025-12-13 09:55:04
+[2025-12-13 10:43:41] [DEBUG] [src.task.bobbin_task._sequence] Loaded Existing Data: 2025-12-11 12:55:04
+[2025-12-13 10:43:41] [INFO] [src.task.bobbin_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-11 12:55:04
+[2025-12-13 10:43:41] [DEBUG] [src.task.bobbin_task._sequence] Is New Data Valid? : True
+[2025-12-13 10:43:41] [INFO] [src.task.bobbin_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-13 10:43:41] [DEBUG] [src.task.bobbin_task._sequence] Generated Report: {'cathode': '🧵 𝗡𝗡𝗗 𝗕𝗢𝗕𝗕𝗜𝗡 𝗖𝗔𝗧𝗛𝗢𝗗𝗘\n\nCathode Bobbin Qty: 7\nLoading Rate: 87.5 %', 'anode': '🧵 𝗡𝗡𝗗 𝗕𝗢𝗕𝗕𝗜𝗡 𝗔𝗡𝗢𝗗𝗘\n\nAnode Bobbin Qty: 5\nLoading Rate: 79.17 %'}
+[2025-12-13 10:43:41] [INFO] [src.task.bobbin_task._sequence] 5. Report formatted successfully.
+[2025-12-13 10:43:41] [DEBUG] [src.task.bobbin_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-13 10:43:41] [INFO] [src.task.bobbin_task._sequence] 6. New JSON data saved successfully.
+[2025-12-13 10:43:41] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: text_message
+[2025-12-13 10:43:51] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: text_message
+[2025-12-13 10:43:51] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-12-13 10:43:51] [INFO] [__main__.<module>] Application stopped by user (Ctrl+C)

@@ -1,0 +1,48 @@
+[2025-12-11 14:01:17] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-11 14:01:36] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Samples] Saved slave2_photo.jpeg
+[2025-12-11 14:01:40] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Samples] Saved inspection_result.jpeg
+[2025-12-11 14:01:41] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Samples] Saved slave1_photo.jpeg
+[2025-12-11 14:01:41] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos from None
+[2025-12-11 14:01:44] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:02:04] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 0/1 chatrooms
+[2025-12-11 14:02:04] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] No images sent - skipping cleanup to avoid closing wrong windows
+[2025-12-11 14:02:04] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-11 14:02:04] [ERROR] [src.task.unloader_task._backup_file] Error backing up file: join() argument must be str, bytes, or os.PathLike object, not 'NoneType'
+[2025-12-11 14:02:04] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent: slave2_photo.jpeg
+[2025-12-11 14:02:04] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:02:23] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 0/1 chatrooms
+[2025-12-11 14:02:24] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] No images sent - skipping cleanup to avoid closing wrong windows
+[2025-12-11 14:02:24] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-11 14:02:24] [ERROR] [src.task.unloader_task._backup_file] Error backing up file: join() argument must be str, bytes, or os.PathLike object, not 'NoneType'
+[2025-12-11 14:02:24] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent: inspection_result.jpeg
+[2025-12-11 14:02:24] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:13:21] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-11 14:14:08] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Samples] Saved slave2_photo.jpeg
+[2025-12-11 14:14:15] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Samples] Saved inspection_result.jpeg
+[2025-12-11 14:14:15] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Samples] Saved slave1_photo.jpeg
+[2025-12-11 14:14:15] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-11 14:14:18] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:14:38] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-11 14:14:38] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-11 14:14:38] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: 
+[2025-12-11 14:14:38] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: 김지희 (Jihee Kim)
+[2025-12-11 14:14:38] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-11 14:14:39] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-11 14:14:39] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-11 14:14:39] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent: slave2_photo.jpeg
+[2025-12-11 14:14:39] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:15:11] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 6619746: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-11 14:15:11] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped
+[2025-12-11 14:16:04] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-11 14:16:57] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved slave2_photo.jpeg
+[2025-12-11 14:17:04] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved inspection_result.jpeg
+[2025-12-11 14:17:05] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved slave1_photo.jpeg
+[2025-12-11 14:17:05] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-11 14:17:08] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:23:54] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-11 14:24:47] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved slave2_photo.jpeg
+[2025-12-11 14:24:52] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved inspection_result.jpeg
+[2025-12-11 14:24:53] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved slave1_photo.jpeg
+[2025-12-11 14:24:53] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-11 14:24:56] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 14:25:52] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped

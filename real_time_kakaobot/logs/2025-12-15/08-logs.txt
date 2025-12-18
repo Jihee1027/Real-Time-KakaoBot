@@ -1,0 +1,86 @@
+[2025-12-15 08:08:56] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-15 11:13:36] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 11:19:31] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 11:20:25] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 11:21:54] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 11:23:39] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 11:28:48] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:36:42] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:37:45] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:38:41] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:40:40] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:41:35] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:44:20] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 12:56:37] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:03:16] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:03:35] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:04:17] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:04:51] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:05:31] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:05:46] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:11:37] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:11:37] [INFO] [src.task.unloader_task.on_send_photo] Sending 1 photos
+[2025-12-15 13:11:40] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-15 13:13:38] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:13:38] [INFO] [src.task.unloader_task.on_send_photo] Sending 1 photos
+[2025-12-15 13:13:52] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-15 13:13:52] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-15 13:13:52] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader2\2025-12\15\slave1_131352.jpeg
+[2025-12-15 13:13:52] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave1.jpeg
+[2025-12-15 13:13:52] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 13:13:52] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 1 photos to KakaoTalk in ONE message
+[2025-12-15 13:13:52] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 1 sent, 0 failed
+[2025-12-15 13:15:55] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-15 13:15:55] [ERROR] [src.task.unloader_task._backup_file] Error backing up file: [WinError 2] The system cannot find the file specified
+[2025-12-15 13:15:55] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 13:15:55] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 1 photos to KakaoTalk in ONE message
+[2025-12-15 13:15:55] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 1 sent, 0 failed
+[2025-12-15 13:17:46] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved full_master_image_12152025_131738.jpeg
+[2025-12-15 13:17:47] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:17:47] [INFO] [src.task.unloader_task.on_send_photo] Sending 2 photos
+[2025-12-15 13:17:50] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-15 13:19:39] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved full_master_image_12152025_131738.jpeg
+[2025-12-15 13:19:41] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved full_master_image_12152025_131928.jpeg
+[2025-12-15 13:19:44] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1.jpeg
+[2025-12-15 13:19:44] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-15 13:20:02] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-15 13:20:02] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader2\2025-12\15\full_master_image_12152025_131738_132002.jpeg
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\full_master_image_12152025_131738.jpeg
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_131738.jpeg
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader2\2025-12\15\slave1_132002.jpeg
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave1.jpeg
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 2 photos to KakaoTalk in ONE message
+[2025-12-15 13:20:02] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 2 sent, 0 failed
+[2025-12-15 13:20:18] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader33] Saved full_master_image_12152025_132012.jpeg
+[2025-12-15 13:20:18] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader33] Saved full_master_image_12152025_131738.jpeg
+[2025-12-15 13:20:21] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader33] Saved full_master_image_12152025_131928.jpeg
+[2025-12-15 13:20:21] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader33] Saved slave1.jpeg
+[2025-12-15 13:20:21] [INFO] [src.task.unloader_task.on_send_photo] Sending 4 photos
+[2025-12-15 13:20:54] [WARNING] [src.services.kakao_sender.kakao_lock_manager.acquire] ⏱️ KakaoTalk lock timeout for: image_message (waited 30s)
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader33\2025-12\15\full_master_image_12152025_132012_132054.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader33\full_master_image_12152025_132012.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_132012.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader33\2025-12\15\full_master_image_12152025_131738_132054.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader33\full_master_image_12152025_131738.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_131738.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader33\2025-12\15\full_master_image_12152025_131928_132054.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader33\full_master_image_12152025_131928.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_131928.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader33\2025-12\15\slave1_132054.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader33\slave1.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 4 photos to KakaoTalk in ONE message
+[2025-12-15 13:20:54] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 4 sent, 0 failed
+[2025-12-15 13:24:04] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-15 13:24:04] [ERROR] [src.task.unloader_task._backup_file] Error backing up file: [WinError 2] The system cannot find the file specified
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_131738.jpeg
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader2\2025-12\15\full_master_image_12152025_131928_132404.jpeg
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\full_master_image_12152025_131928.jpeg
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_131928.jpeg
+[2025-12-15 13:24:04] [ERROR] [src.task.unloader_task._backup_file] Error backing up file: [WinError 2] The system cannot find the file specified
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-15 13:24:04] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-15 13:33:02] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped

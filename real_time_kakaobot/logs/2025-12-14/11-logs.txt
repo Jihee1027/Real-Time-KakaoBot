@@ -1,0 +1,5 @@
+[2025-12-14 11:39:39] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 8914950: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-14 11:39:41] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-14 11:41:41] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-14 11:41:41] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed: Integrated Search
+[2025-12-14 11:41:41] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 windows

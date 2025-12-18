@@ -1,0 +1,445 @@
+[2025-12-10 13:32:03] [INFO] [__main__.execute_sequence] Executing NNDB1 Task Sequence
+[2025-12-10 13:32:03] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:32:05] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:02:59
+[2025-12-10 13:32:05] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:32:05] [DEBUG] [__main__._sequence] Fetched Email Data: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:32:05] [INFO] [__main__._sequence] 1. Email fetched with timestamp: 2025-11-21 01:02:59
+[2025-12-10 13:32:05] [DEBUG] [__main__._sequence] Transformed JSON Data: 2025-11-21 01:02:59
+[2025-12-10 13:32:05] [INFO] [__main__._sequence] 2. JSON data transformed with timestamp: 2025-11-21 01:02:59
+[2025-12-10 13:32:05] [DEBUG] [__main__._sequence] Loaded Existing Data: 2025-11-21 01:02:56
+[2025-12-10 13:32:05] [INFO] [__main__._sequence] 3. Existing JSON data loaded with timestamp: 2025-11-21 01:02:56
+[2025-12-10 13:32:05] [DEBUG] [__main__._sequence] Is New Data Valid? : True
+[2025-12-10 13:32:05] [INFO] [__main__._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:32:05] [DEBUG] [__main__._sequence] Generated Report: {'cathode': '📊𝗠𝗜𝟭 𝗡𝗡𝗗\n\nCathode\n𝗡𝗡𝗗 (𝗖)#03  6616 (2760, +3856)\n↑-7970 since last hour\n\n𝗡𝗡𝗗 (𝗖)#04  7028 (2760, +4268)\n↑-5618 since last hour\n\n𝗡𝗡𝗗 (𝗖)#05  12305 (2760, +9545)\n↑+12305 since last hour\n\n𝗡𝗡𝗗 (𝗖)#06  10315 (2760, +7555)\n↑+10315 since last hour\n\nTotal Cathode: 36264 (target: 11040)\nCathode daily Target: 13250', 'anode': '📊𝗠𝗜𝟭 𝗡𝗡𝗗\n\nAnode\n𝗡𝗡𝗗 (𝗔)#03  10259 (1840, +8419)\n↑-1014 since last hour\n\n𝗡𝗡𝗗 (𝗔)#04  8910 (1840, +7070)\n↑-4890 since last hour\n\n𝗡𝗡𝗗 (𝗔)#05  10282 (1840, +8442)\n↑+10282 since last hour\n\n𝗡𝗡𝗗 (𝗔)#06  11402 (1840, +9562)\n↑+11402 since last hour\n\n𝗡𝗡𝗗 (𝗔)#07  1773 (1840, -67)\n↑+1773 since last hour\n\n𝗡𝗡𝗗 (𝗔)#08  437 (1840, -1403)\n↑+437 since last hour\n\nTotal Anode: 43063 (target: 11040)\nAnode daily Target: 13250', 'total': '📊𝗠𝗜𝟭 𝗡𝗡𝗗\n\nCathode\n𝗡𝗡𝗗 (𝗖)#03  6616 (2760, +3856)\n↑-7970 since last hour\n\n𝗡𝗡𝗗 (𝗖)#04  7028 (2760, +4268)\n↑-5618 since last hour\n\n𝗡𝗡𝗗 (𝗖)#05  12305 (2760, +9545)\n↑+12305 since last hour\n\n𝗡𝗡𝗗 (𝗖)#06  10315 (2760, +7555)\n↑+10315 since last hour\n\nTotal Cathode: 36264 (target: 11040)\nCathode daily Target: 13250\n\nAnode\n𝗡𝗡𝗗 (𝗔)#03  10259 (1840, +8419)\n↑-1014 since last hour\n\n𝗡𝗡𝗗 (𝗔)#04  8910 (1840, +7070)\n↑-4890 since last hour\n\n𝗡𝗡𝗗 (𝗔)#05  10282 (1840, +8442)\n↑+10282 since last hour\n\n𝗡𝗡𝗗 (𝗔)#06  11402 (1840, +9562)\n↑+11402 since last hour\n\n𝗡𝗡𝗗 (𝗔)#07  1773 (1840, -67)\n↑+1773 since last hour\n\n𝗡𝗡𝗗 (𝗔)#08  437 (1840, -1403)\n↑+437 since last hour\n\nTotal Anode: 43063 (target: 11040)\nAnode daily Target: 13250'}
+[2025-12-10 13:32:05] [INFO] [__main__._sequence] 5. Report formatted successfully.
+[2025-12-10 13:32:05] [DEBUG] [__main__._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:32:05] [INFO] [__main__._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:32:27] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 263690: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-10 13:32:28] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:32:28] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:32:28] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:32:29] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:32:29] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:32:30] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:32:42] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:32:42] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:32:42] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:32:42] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:32:43] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:32:43] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:32:55] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:32:55] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:32:55] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:32:56] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:32:56] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:32:57] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:32:57] [INFO] [__main__._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:32:57] [INFO] [__main__.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-12-10 13:52:02] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-12-10 13:52:02] [INFO] [src.runner.runner.run] Starting Task: NND B2 Task
+[2025-12-10 13:52:02] [INFO] [src.task.nnd_b2_task.execute_sequence] Executing NNDB2 Task Sequence
+[2025-12-10 13:52:02] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:52:03] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:02:59
+[2025-12-10 13:52:03] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:52:03] [DEBUG] [src.task.nnd_b2_task._sequence] Fetched Email Data: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:52:03] [INFO] [src.task.nnd_b2_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:02:59
+[2025-12-10 13:52:03] [ERROR] [src.services.file_handler.processed_email_handler.load_processed_emails] Error loading processed emails: Expecting value: line 1 column 1 (char 0)
+[2025-12-10 13:52:03] [DEBUG] [src.task.nnd_b2_task._sequence] Transformed JSON Data: 2025-11-21 01:02:59
+[2025-12-10 13:52:03] [INFO] [src.task.nnd_b2_task._sequence] 2. Text content parsed and transformed to JSON with timestamp: 2025-11-21 01:02:59
+[2025-12-10 13:52:03] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b2_report_formatter._build_prev_map] Previous data map keys: ['NND (C) #01', 'NND (C) #02', 'NND (C) #03', 'NND (C) #04', 'NND (C) #05', 'NND (C) #06', 'NND (A) #01', 'NND (A) #02', 'NND (A) #03', 'NND (A) #04', 'NND (A) #05', 'NND (A) #06', 'NND (A) #07', 'NND (A) #08']
+[2025-12-10 13:52:03] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b2_report_formatter._build_prev_map] Current data entries: ['NND (C) #01', 'NND (C) #02', 'NND (C) #03', 'NND (C) #04', 'NND (C) #05', 'NND (C) #06', 'NND (A) #01', 'NND (A) #02', 'NND (A) #03', 'NND (A) #04', 'NND (A) #05', 'NND (A) #06', 'NND (A) #07', 'NND (A) #08']
+[2025-12-10 13:52:03] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b2_report_formatter._build_prev_map] Previous data map keys: ['NND (C) #01', 'NND (C) #02', 'NND (C) #03', 'NND (C) #04', 'NND (C) #05', 'NND (C) #06', 'NND (A) #01', 'NND (A) #02', 'NND (A) #03', 'NND (A) #04', 'NND (A) #05', 'NND (A) #06', 'NND (A) #07', 'NND (A) #08']
+[2025-12-10 13:52:03] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b2_report_formatter._build_prev_map] Current data entries: ['NND (C) #01', 'NND (C) #02', 'NND (C) #03', 'NND (C) #04', 'NND (C) #05', 'NND (C) #06', 'NND (A) #01', 'NND (A) #02', 'NND (A) #03', 'NND (A) #04', 'NND (A) #05', 'NND (A) #06', 'NND (A) #07', 'NND (A) #08']
+[2025-12-10 13:52:03] [DEBUG] [src.task.nnd_b2_task._sequence] Generated Report: {'cathode': '📊𝗠𝗜𝟮 𝗡𝗡𝗗\n\nCathode\n𝗡𝗡𝗗 (𝗖)#01  12229 (5555, +6674)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#02  9746 (5555, +4191)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#03  6616 (5555, +1061)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#04  7028 (5555, +1473)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#05  12305 (5555, +6750)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#06  10315 (5555, +4760)\n↑+0 since last hour\n\nTotal Cathode: 58239 (target: 33330)\nCathode daily Target: 40000', 'anode': '📊𝗠𝗜𝟮 𝗡𝗡𝗗\n\nAnode\n𝗡𝗡𝗗 ()#01  8691 (4166, +4525)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#02  6678 (4166, +2512)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#03  10259 (4166, +6093)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#04  8910 (4166, +4744)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#05  10282 (4166, +6116)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#06  11402 (4166, +7236)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#07  1773 (4166, -2393)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#08  437 (4166, -3729)\n↑+0 since last hour\n\nTotal Anode: 58432 (target: 33328)\nAnode daily Target: 40000', 'total': '📊𝗠𝗜𝟮 𝗡𝗡𝗗\n\nCathode\n𝗡𝗡𝗗 (𝗖)#01  12229 (5555, +6674)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#02  9746 (5555, +4191)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#03  6616 (5555, +1061)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#04  7028 (5555, +1473)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#05  12305 (5555, +6750)\n↑+0 since last hour\n\n𝗡𝗡𝗗 (𝗖)#06  10315 (5555, +4760)\n↑+0 since last hour\n\nTotal Cathode: 58239 (target: 33330)\nCathode daily Target: 40000\n\nAnode\n𝗡𝗡𝗗 ()#01  8691 (4166, +4525)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#02  6678 (4166, +2512)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#03  10259 (4166, +6093)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#04  8910 (4166, +4744)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#05  10282 (4166, +6116)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#06  11402 (4166, +7236)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#07  1773 (4166, -2393)\n↑+0 since last hour\n\n𝗡𝗡𝗗 ()#08  437 (4166, -3729)\n↑+0 since last hour\n\nTotal Anode: 58432 (target: 33328)\nAnode daily Target: 40000'}
+[2025-12-10 13:52:03] [INFO] [src.task.nnd_b2_task._sequence] 3. Report formatted successfully.
+[2025-12-10 13:52:03] [INFO] [src.task.nnd_b2_task._sequence] 4. New JSON data saved for next comparison.
+[2025-12-10 13:52:15] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:52:15] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:52:15] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:52:16] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:52:17] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:52:17] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:52:29] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:52:29] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:52:29] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:52:30] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:52:30] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:52:31] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:52:43] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:52:43] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:52:43] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:52:44] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:52:44] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:52:45] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:52:45] [INFO] [src.task.nnd_b2_task._sequence] 5. Kakao messages sent successfully.
+[2025-12-10 13:52:45] [ERROR] [src.services.file_handler.processed_email_handler.load_processed_emails] Error loading processed emails: Expecting value: line 1 column 1 (char 0)
+[2025-12-10 13:52:45] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: nnd_b2 - 2025-11-21 01:02:59
+[2025-12-10 13:52:45] [INFO] [src.task.nnd_b2_task._sequence] 6. Email marked as processed.
+[2025-12-10 13:52:45] [INFO] [src.task.nnd_b2_task.execute_sequence] Exiting NNDB2 Task Sequence
+[2025-12-10 13:52:45] [INFO] [src.runner.runner.run] Ending Task: NND B2 Task
+[2025-12-10 13:52:45] [INFO] [src.runner.runner.run] Starting Task: Rollpress Task
+[2025-12-10 13:52:45] [INFO] [src.task.rollpress_task.execute_sequence] Executing Rollpress Task Sequence
+[2025-12-10 13:52:45] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:52:46] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:03:01
+[2025-12-10 13:52:46] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: RP production report
+[2025-12-10 13:52:46] [DEBUG] [src.task.rollpress_task._sequence] Fetched Email Data: RP production report
+[2025-12-10 13:52:46] [INFO] [src.task.rollpress_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:52:46] [DEBUG] [src.task.rollpress_task._sequence] Transformed JSON Data: 2025-11-21 01:03:01
+[2025-12-10 13:52:46] [INFO] [src.task.rollpress_task._sequence] 2. JSON data transformed with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:52:46] [DEBUG] [src.task.rollpress_task._sequence] Loaded Existing Data: 2025-11-21 01:03:01
+[2025-12-10 13:52:46] [INFO] [src.task.rollpress_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:52:46] [DEBUG] [src.task.rollpress_task._sequence] Is New Data Valid? : False
+[2025-12-10 13:52:46] [INFO] [src.task.rollpress_task._sequence] 4. Data validation result: No valid new data
+[2025-12-10 13:52:46] [DEBUG] [src.task.rollpress_task._sequence] Generated Report: {'rollpress': '🔄 𝗥𝗢𝗟𝗟𝗣𝗥𝗘𝗦𝗦 (JF2)\n\nCathode: 52193 (target: 0, +52193)\n\nAnode: 55343 (target: 0, +55343)\nDaily Target: 69100 (-13757)'}
+[2025-12-10 13:52:46] [INFO] [src.task.rollpress_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:52:46] [DEBUG] [src.task.rollpress_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:52:46] [INFO] [src.task.rollpress_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:52:58] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:52:58] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:52:58] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:52:59] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:52:59] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:53:00] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:53:00] [INFO] [src.task.rollpress_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:53:00] [INFO] [src.task.rollpress_task.execute_sequence] Exiting Rollpress Task Sequence
+[2025-12-10 13:53:00] [INFO] [src.runner.runner.run] Ending Task: Rollpress Task
+[2025-12-10 13:53:00] [INFO] [src.runner.runner.run] Starting Task: Bobbin Task
+[2025-12-10 13:53:00] [INFO] [src.task.bobbin_task.execute_sequence] Executing Bobbin Task Sequence
+[2025-12-10 13:53:00] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:53:02] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 12:55:03
+[2025-12-10 13:53:02] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Stocker Status — 2025-12-10 12:55:01
+[2025-12-10 13:53:02] [DEBUG] [src.task.bobbin_task._sequence] Fetched Email Data: Stocker Status — 2025-12-10 12:55:01
+[2025-12-10 13:53:02] [INFO] [src.task.bobbin_task._sequence] 1. Email fetched with timestamp: 2025-12-10 12:55:03
+[2025-12-10 13:53:02] [DEBUG] [src.task.bobbin_task._sequence] Transformed JSON Data: 2025-12-10 12:55:03
+[2025-12-10 13:53:02] [INFO] [src.task.bobbin_task._sequence] 2. JSON data transformed with timestamp: 2025-12-10 12:55:03
+[2025-12-10 13:53:02] [DEBUG] [src.task.bobbin_task._sequence] Loaded Existing Data: 2025-12-09 17:55:04
+[2025-12-10 13:53:02] [INFO] [src.task.bobbin_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-09 17:55:04
+[2025-12-10 13:53:02] [DEBUG] [src.task.bobbin_task._sequence] Is New Data Valid? : True
+[2025-12-10 13:53:02] [INFO] [src.task.bobbin_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:53:02] [DEBUG] [src.task.bobbin_task._sequence] Generated Report: {'cathode': '🧵 𝗡𝗡𝗗 𝗕𝗢𝗕𝗕𝗜𝗡 𝗖𝗔𝗧𝗛𝗢𝗗𝗘\n\nCathode Bobbin Qty: 13\nLoading Rate: 80.0 %', 'anode': '🧵 𝗡𝗡𝗗 𝗕𝗢𝗕𝗕𝗜𝗡 𝗔𝗡𝗢𝗗𝗘\n\nAnode Bobbin Qty: 1\nLoading Rate: 88.33 %'}
+[2025-12-10 13:53:02] [INFO] [src.task.bobbin_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:53:02] [DEBUG] [src.task.bobbin_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:53:02] [INFO] [src.task.bobbin_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:53:14] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:53:14] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:53:14] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:53:15] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:53:15] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:53:16] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:53:28] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:53:28] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:53:28] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:53:29] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:53:29] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:53:30] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:53:30] [INFO] [src.task.bobbin_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:53:30] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: bobbin - 2025-12-10 12:55:03
+[2025-12-10 13:53:30] [INFO] [src.task.bobbin_task._sequence] 8. Email marked as processed.
+[2025-12-10 13:53:30] [INFO] [src.task.bobbin_task.execute_sequence] Exiting Bobbin Task Sequence
+[2025-12-10 13:53:30] [INFO] [src.runner.runner.run] Ending Task: Bobbin Task
+[2025-12-10 13:53:30] [INFO] [src.runner.runner.run] Starting Task: Coater B1 Task
+[2025-12-10 13:53:30] [INFO] [src.task.coater_b1_task.execute_sequence] Executing Coater B1 Task Sequence
+[2025-12-10 13:53:30] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:53:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 12:55:05
+[2025-12-10 13:53:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Coater1 Report - 2025-12-10 12:55:01
+[2025-12-10 13:53:31] [DEBUG] [src.task.coater_b1_task._sequence] Fetched Email Data: Coater1 Report - 2025-12-10 12:55:01
+[2025-12-10 13:53:31] [INFO] [src.task.coater_b1_task._sequence] 1. Email fetched with timestamp: 2025-12-10 12:55:05
+[2025-12-10 13:53:31] [DEBUG] [src.task.coater_b1_task._sequence] Transformed JSON Data: 2025-12-10 12:55:05
+[2025-12-10 13:53:31] [INFO] [src.task.coater_b1_task._sequence] 2. JSON data transformed with timestamp: 2025-12-10 12:55:05
+[2025-12-10 13:53:31] [DEBUG] [src.task.coater_b1_task._sequence] Loaded Existing Data: 2025-12-09 17:55:08
+[2025-12-10 13:53:31] [INFO] [src.task.coater_b1_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-09 17:55:08
+[2025-12-10 13:53:31] [DEBUG] [src.task.coater_b1_task._sequence] Is New Data Valid? : True
+[2025-12-10 13:53:31] [INFO] [src.task.coater_b1_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:53:31] [DEBUG] [src.task.coater_b1_task._sequence] Generated Report: {'cathode': '🔳𝗠𝗜𝟭 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#01  10453 (13250, -2797)\n↑+5229 since last hour\n\nTotal Cathode: 10453 (target: 13250)\nCathode daily Target: 13250', 'anode': '🔳𝗠𝗜𝟭 𝗖𝗼𝗮𝘁𝗲𝗿\n\nAnode\nTotal Anode: 0 (target: 0)\nAnode daily Target: 13250', 'total': '🔳𝗠𝗜𝟭 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#01  10453 (13250, -2797)\n↑+5229 since last hour\n\nTotal Cathode: 10453 (target: 13250)\nCathode daily Target: 13250\n\nAnode\nTotal Anode: 0 (target: 0)\nAnode daily Target: 13250'}
+[2025-12-10 13:53:31] [INFO] [src.task.coater_b1_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:53:31] [DEBUG] [src.task.coater_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:53:31] [INFO] [src.task.coater_b1_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:53:43] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:53:43] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:53:43] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:53:44] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:53:45] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:53:45] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:53:57] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:53:57] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:53:57] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:53:58] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:53:58] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:53:59] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:54:11] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:54:11] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:54:11] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:54:12] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:54:12] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:54:12] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:54:12] [INFO] [src.task.coater_b1_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:54:12] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: coater_b1 - 2025-12-10 12:55:05
+[2025-12-10 13:54:12] [INFO] [src.task.coater_b1_task._sequence] 8. Email marked as processed.
+[2025-12-10 13:54:12] [INFO] [src.task.coater_b1_task.execute_sequence] Exiting Coater B1 Task Sequence
+[2025-12-10 13:54:12] [INFO] [src.runner.runner.run] Ending Task: Coater B1 Task
+[2025-12-10 13:54:12] [INFO] [src.runner.runner.run] Starting Task: Coater B2 Task
+[2025-12-10 13:54:12] [INFO] [src.task.coater_b2_task.execute_sequence] Executing Coater B2 Task Sequence
+[2025-12-10 13:54:13] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:54:14] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 12:55:07
+[2025-12-10 13:54:14] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Coater2 Report — 2025-12-10 12:55:01
+[2025-12-10 13:54:14] [DEBUG] [src.task.coater_b2_task._sequence] Fetched Email Data: Coater2 Report — 2025-12-10 12:55:01
+[2025-12-10 13:54:14] [INFO] [src.task.coater_b2_task._sequence] 1. Email fetched with timestamp: 2025-12-10 12:55:07
+[2025-12-10 13:54:14] [DEBUG] [src.task.coater_b2_task._sequence] Transformed JSON Data: 2025-12-10 12:55:07
+[2025-12-10 13:54:14] [INFO] [src.task.coater_b2_task._sequence] 2. JSON data transformed with timestamp: 2025-12-10 12:55:07
+[2025-12-10 13:54:14] [DEBUG] [src.task.coater_b2_task._sequence] Loaded Existing Data: 2025-12-09 16:55:10
+[2025-12-10 13:54:14] [INFO] [src.task.coater_b2_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-09 16:55:10
+[2025-12-10 13:54:14] [DEBUG] [src.task.coater_b2_task._sequence] Is New Data Valid? : True
+[2025-12-10 13:54:14] [INFO] [src.task.coater_b2_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:54:14] [DEBUG] [src.task.coater_b2_task._sequence] Generated Report: {'cathode': '🔳𝗠𝗜𝟮 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#03  1263 (6625, -5362)\n↑-14216 since last hour\n\n𝗖𝗢𝗧 (𝗖)#04  9311 (6625, +2686)\n↑-4356 since last hour\n\nTotal Cathode: 10574 (target: 13250)\nCathode daily Target: 13250', 'anode': '🔳𝗠𝗜𝟮 𝗖𝗼𝗮𝘁𝗲𝗿\n\nAnode\n𝗖𝗢𝗧 (𝗔)#03  0 (6625, -6625)\n↑-5070 since last hour\n\n𝗖𝗢𝗧 (𝗔)#04  11228 (6625, +4603)\n↑-8191 since last hour\n\nTotal Anode: 11228 (target: 13250)\nAnode daily Target: 13250', 'total': '🔳𝗠𝗜𝟮 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#03  1263 (6625, -5362)\n↑-14216 since last hour\n\n𝗖𝗢𝗧 (𝗖)#04  9311 (6625, +2686)\n↑-4356 since last hour\n\nTotal Cathode: 10574 (target: 13250)\nCathode daily Target: 13250\n\nAnode\n𝗖𝗢𝗧 (𝗔)#03  0 (6625, -6625)\n↑-5070 since last hour\n\n𝗖𝗢𝗧 (𝗔)#04  11228 (6625, +4603)\n↑-8191 since last hour\n\nTotal Anode: 11228 (target: 13250)\nAnode daily Target: 13250'}
+[2025-12-10 13:54:14] [INFO] [src.task.coater_b2_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:54:14] [DEBUG] [src.task.coater_b2_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:54:14] [INFO] [src.task.coater_b2_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:54:26] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:54:26] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:54:26] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:54:27] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:54:27] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:54:28] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:54:40] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:54:40] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:54:40] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:54:41] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:54:41] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:54:42] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:54:54] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:54:54] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:54:54] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:54:54] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:54:55] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:54:55] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:54:55] [INFO] [src.task.coater_b2_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:54:55] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: coater_b2 - 2025-12-10 12:55:07
+[2025-12-10 13:54:55] [INFO] [src.task.coater_b2_task._sequence] 8. Email marked as processed.
+[2025-12-10 13:54:55] [INFO] [src.task.coater_b2_task.execute_sequence] Exiting Coater B2 Task Sequence
+[2025-12-10 13:54:55] [INFO] [src.runner.runner.run] Ending Task: Coater B2 Task
+[2025-12-10 13:54:55] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-12-10 13:54:59] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-12-10 13:54:59] [INFO] [src.runner.runner.run] Starting Task: NND B2 Task
+[2025-12-10 13:54:59] [INFO] [src.task.nnd_b2_task.execute_sequence] Executing NNDB2 Task Sequence
+[2025-12-10 13:54:59] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:55:00] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:02:59
+[2025-12-10 13:55:00] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:55:01] [DEBUG] [src.task.nnd_b2_task._sequence] Fetched Email Data: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:55:01] [INFO] [src.task.nnd_b2_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:02:59
+[2025-12-10 13:55:01] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for nnd_b2: 2025-11-21 01:02:59
+[2025-12-10 13:55:01] [INFO] [src.task.nnd_b2_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-10 13:55:01] [INFO] [src.task.nnd_b2_task.execute_sequence] Exiting NNDB2 Task Sequence
+[2025-12-10 13:55:01] [INFO] [src.runner.runner.run] Ending Task: NND B2 Task
+[2025-12-10 13:55:01] [INFO] [src.runner.runner.run] Starting Task: Rollpress Task
+[2025-12-10 13:55:01] [INFO] [src.task.rollpress_task.execute_sequence] Executing Rollpress Task Sequence
+[2025-12-10 13:55:01] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:55:02] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:03:01
+[2025-12-10 13:55:02] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: RP production report
+[2025-12-10 13:55:02] [DEBUG] [src.task.rollpress_task._sequence] Fetched Email Data: RP production report
+[2025-12-10 13:55:02] [INFO] [src.task.rollpress_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:55:02] [DEBUG] [src.task.rollpress_task._sequence] Transformed JSON Data: 2025-11-21 01:03:01
+[2025-12-10 13:55:02] [INFO] [src.task.rollpress_task._sequence] 2. JSON data transformed with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:55:02] [DEBUG] [src.task.rollpress_task._sequence] Loaded Existing Data: 2025-11-21 01:03:01
+[2025-12-10 13:55:02] [INFO] [src.task.rollpress_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:55:02] [DEBUG] [src.task.rollpress_task._sequence] Is New Data Valid? : False
+[2025-12-10 13:55:02] [INFO] [src.task.rollpress_task._sequence] 4. Data validation result: No valid new data
+[2025-12-10 13:55:02] [DEBUG] [src.task.rollpress_task._sequence] Generated Report: {'rollpress': '🔄 𝗥𝗢𝗟𝗟𝗣𝗥𝗘𝗦𝗦 (JF2)\n\nCathode: 52193 (target: 0, +52193)\n\nAnode: 55343 (target: 0, +55343)\nDaily Target: 69100 (-13757)'}
+[2025-12-10 13:55:02] [INFO] [src.task.rollpress_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:55:02] [DEBUG] [src.task.rollpress_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:55:02] [INFO] [src.task.rollpress_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:55:14] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:55:14] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:55:14] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:55:15] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:55:15] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:55:16] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:55:16] [INFO] [src.task.rollpress_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:55:16] [INFO] [src.task.rollpress_task.execute_sequence] Exiting Rollpress Task Sequence
+[2025-12-10 13:55:16] [INFO] [src.runner.runner.run] Ending Task: Rollpress Task
+[2025-12-10 13:55:16] [INFO] [src.runner.runner.run] Starting Task: Bobbin Task
+[2025-12-10 13:55:16] [INFO] [src.task.bobbin_task.execute_sequence] Executing Bobbin Task Sequence
+[2025-12-10 13:55:16] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:55:17] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 13:55:04
+[2025-12-10 13:55:17] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Stocker Status — 2025-12-10 13:55:01
+[2025-12-10 13:55:18] [DEBUG] [src.task.bobbin_task._sequence] Fetched Email Data: Stocker Status — 2025-12-10 13:55:01
+[2025-12-10 13:55:18] [INFO] [src.task.bobbin_task._sequence] 1. Email fetched with timestamp: 2025-12-10 13:55:04
+[2025-12-10 13:55:18] [DEBUG] [src.task.bobbin_task._sequence] Transformed JSON Data: 2025-12-10 13:55:04
+[2025-12-10 13:55:18] [INFO] [src.task.bobbin_task._sequence] 2. JSON data transformed with timestamp: 2025-12-10 13:55:04
+[2025-12-10 13:55:18] [DEBUG] [src.task.bobbin_task._sequence] Loaded Existing Data: 2025-12-10 12:55:03
+[2025-12-10 13:55:18] [INFO] [src.task.bobbin_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-10 12:55:03
+[2025-12-10 13:55:18] [DEBUG] [src.task.bobbin_task._sequence] Is New Data Valid? : True
+[2025-12-10 13:55:18] [INFO] [src.task.bobbin_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:55:18] [DEBUG] [src.task.bobbin_task._sequence] Generated Report: {'cathode': '🧵 𝗡𝗡𝗗 𝗕𝗢𝗕𝗕𝗜𝗡 𝗖𝗔𝗧𝗛𝗢𝗗𝗘\n\nCathode Bobbin Qty: 9\nLoading Rate: 75.0 %', 'anode': '🧵 𝗡𝗡𝗗 𝗕𝗢𝗕𝗕𝗜𝗡 𝗔𝗡𝗢𝗗𝗘\n\nAnode Bobbin Qty: 5\nLoading Rate: 90.0 %'}
+[2025-12-10 13:55:18] [INFO] [src.task.bobbin_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:55:18] [DEBUG] [src.task.bobbin_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:55:18] [INFO] [src.task.bobbin_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:55:30] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:55:30] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:55:30] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:55:30] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:55:31] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:55:31] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:55:44] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:55:44] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:55:44] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:55:44] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:55:45] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:55:45] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:55:45] [INFO] [src.task.bobbin_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:55:45] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: bobbin - 2025-12-10 13:55:04
+[2025-12-10 13:55:45] [INFO] [src.task.bobbin_task._sequence] 8. Email marked as processed.
+[2025-12-10 13:55:45] [INFO] [src.task.bobbin_task.execute_sequence] Exiting Bobbin Task Sequence
+[2025-12-10 13:55:45] [INFO] [src.runner.runner.run] Ending Task: Bobbin Task
+[2025-12-10 13:55:45] [INFO] [src.runner.runner.run] Starting Task: Coater B1 Task
+[2025-12-10 13:55:45] [INFO] [src.task.coater_b1_task.execute_sequence] Executing Coater B1 Task Sequence
+[2025-12-10 13:55:45] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:55:47] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 13:55:06
+[2025-12-10 13:55:47] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Coater1 Report - 2025-12-10 13:55:01
+[2025-12-10 13:55:47] [DEBUG] [src.task.coater_b1_task._sequence] Fetched Email Data: Coater1 Report - 2025-12-10 13:55:01
+[2025-12-10 13:55:47] [INFO] [src.task.coater_b1_task._sequence] 1. Email fetched with timestamp: 2025-12-10 13:55:06
+[2025-12-10 13:55:47] [DEBUG] [src.task.coater_b1_task._sequence] Transformed JSON Data: 2025-12-10 13:55:06
+[2025-12-10 13:55:47] [INFO] [src.task.coater_b1_task._sequence] 2. JSON data transformed with timestamp: 2025-12-10 13:55:06
+[2025-12-10 13:55:47] [DEBUG] [src.task.coater_b1_task._sequence] Loaded Existing Data: 2025-12-10 12:55:05
+[2025-12-10 13:55:47] [INFO] [src.task.coater_b1_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-10 12:55:05
+[2025-12-10 13:55:47] [DEBUG] [src.task.coater_b1_task._sequence] Is New Data Valid? : True
+[2025-12-10 13:55:47] [INFO] [src.task.coater_b1_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:55:47] [DEBUG] [src.task.coater_b1_task._sequence] Generated Report: {'cathode': '🔳𝗠𝗜𝟭 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#01  12195 (13250, -1055)\n↑+1742 since last hour\n\nTotal Cathode: 12195 (target: 13250)\nCathode daily Target: 13250', 'anode': '🔳𝗠𝗜𝟭 𝗖𝗼𝗮𝘁𝗲𝗿\n\nAnode\nTotal Anode: 0 (target: 0)\nAnode daily Target: 13250', 'total': '🔳𝗠𝗜𝟭 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#01  12195 (13250, -1055)\n↑+1742 since last hour\n\nTotal Cathode: 12195 (target: 13250)\nCathode daily Target: 13250\n\nAnode\nTotal Anode: 0 (target: 0)\nAnode daily Target: 13250'}
+[2025-12-10 13:55:47] [INFO] [src.task.coater_b1_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:55:47] [DEBUG] [src.task.coater_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:55:47] [INFO] [src.task.coater_b1_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:55:59] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:55:59] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:55:59] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:56:00] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:56:00] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:56:01] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:56:13] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:56:13] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:56:13] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:56:13] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:56:14] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:56:14] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:56:26] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:56:26] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:56:26] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:56:27] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:56:28] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:56:28] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:56:28] [INFO] [src.task.coater_b1_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:56:28] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: coater_b1 - 2025-12-10 13:55:06
+[2025-12-10 13:56:28] [INFO] [src.task.coater_b1_task._sequence] 8. Email marked as processed.
+[2025-12-10 13:56:28] [INFO] [src.task.coater_b1_task.execute_sequence] Exiting Coater B1 Task Sequence
+[2025-12-10 13:56:28] [INFO] [src.runner.runner.run] Ending Task: Coater B1 Task
+[2025-12-10 13:56:28] [INFO] [src.runner.runner.run] Starting Task: Coater B2 Task
+[2025-12-10 13:56:28] [INFO] [src.task.coater_b2_task.execute_sequence] Executing Coater B2 Task Sequence
+[2025-12-10 13:56:28] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:56:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 13:55:08
+[2025-12-10 13:56:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Coater2 Report — 2025-12-10 13:55:01
+[2025-12-10 13:56:31] [DEBUG] [src.task.coater_b2_task._sequence] Fetched Email Data: Coater2 Report — 2025-12-10 13:55:01
+[2025-12-10 13:56:31] [INFO] [src.task.coater_b2_task._sequence] 1. Email fetched with timestamp: 2025-12-10 13:55:08
+[2025-12-10 13:56:31] [DEBUG] [src.task.coater_b2_task._sequence] Transformed JSON Data: 2025-12-10 13:55:08
+[2025-12-10 13:56:31] [INFO] [src.task.coater_b2_task._sequence] 2. JSON data transformed with timestamp: 2025-12-10 13:55:08
+[2025-12-10 13:56:31] [DEBUG] [src.task.coater_b2_task._sequence] Loaded Existing Data: 2025-12-10 12:55:07
+[2025-12-10 13:56:31] [INFO] [src.task.coater_b2_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-12-10 12:55:07
+[2025-12-10 13:56:31] [DEBUG] [src.task.coater_b2_task._sequence] Is New Data Valid? : True
+[2025-12-10 13:56:31] [INFO] [src.task.coater_b2_task._sequence] 4. Data validation result: Valid new data found
+[2025-12-10 13:56:31] [DEBUG] [src.task.coater_b2_task._sequence] Generated Report: {'cathode': '🔳𝗠𝗜𝟮 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#03  404 (6625, -6221)\n↑-859 since last hour\n\n𝗖𝗢𝗧 (𝗖)#04  10340 (6625, +3715)\n↑+1029 since last hour\n\nTotal Cathode: 10744 (target: 13250)\nCathode daily Target: 13250', 'anode': '🔳𝗠𝗜𝟮 𝗖𝗼𝗮𝘁𝗲𝗿\n\nAnode\n𝗖𝗢𝗧 (𝗔)#03  0 (6625, -6625)\n↑+0 since last hour\n\n𝗖𝗢𝗧 (𝗔)#04  13273 (6625, +6648)\n↑+2045 since last hour\n\nTotal Anode: 13273 (target: 13250)\nAnode daily Target: 13250', 'total': '🔳𝗠𝗜𝟮 𝗖𝗼𝗮𝘁𝗲𝗿\n\nCathode\n𝗖𝗢𝗧 (𝗖)#03  404 (6625, -6221)\n↑-859 since last hour\n\n𝗖𝗢𝗧 (𝗖)#04  10340 (6625, +3715)\n↑+1029 since last hour\n\nTotal Cathode: 10744 (target: 13250)\nCathode daily Target: 13250\n\nAnode\n𝗖𝗢𝗧 (𝗔)#03  0 (6625, -6625)\n↑+0 since last hour\n\n𝗖𝗢𝗧 (𝗔)#04  13273 (6625, +6648)\n↑+2045 since last hour\n\nTotal Anode: 13273 (target: 13250)\nAnode daily Target: 13250'}
+[2025-12-10 13:56:31] [INFO] [src.task.coater_b2_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:56:31] [DEBUG] [src.task.coater_b2_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:56:31] [INFO] [src.task.coater_b2_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:56:43] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:56:43] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:56:43] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:56:44] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:56:44] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:56:45] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:56:57] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:56:57] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:56:57] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:56:57] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:56:58] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:56:58] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:57:10] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:57:10] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:57:10] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:57:11] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:57:12] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:57:12] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:57:12] [INFO] [src.task.coater_b2_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:57:12] [INFO] [src.services.file_handler.processed_email_handler.mark_email_as_processed] Email marked as processed: coater_b2 - 2025-12-10 13:55:08
+[2025-12-10 13:57:12] [INFO] [src.task.coater_b2_task._sequence] 8. Email marked as processed.
+[2025-12-10 13:57:12] [INFO] [src.task.coater_b2_task.execute_sequence] Exiting Coater B2 Task Sequence
+[2025-12-10 13:57:12] [INFO] [src.runner.runner.run] Ending Task: Coater B2 Task
+[2025-12-10 13:57:12] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-12-10 13:57:14] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-12-10 13:57:14] [INFO] [src.runner.runner.run] Starting Task: NND B2 Task
+[2025-12-10 13:57:14] [INFO] [src.task.nnd_b2_task.execute_sequence] Executing NNDB2 Task Sequence
+[2025-12-10 13:57:14] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:57:16] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:02:59
+[2025-12-10 13:57:16] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:57:16] [DEBUG] [src.task.nnd_b2_task._sequence] Fetched Email Data: [Auto] Notching Summary - 2025-11-15 16:56
+[2025-12-10 13:57:16] [INFO] [src.task.nnd_b2_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:02:59
+[2025-12-10 13:57:16] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for nnd_b2: 2025-11-21 01:02:59
+[2025-12-10 13:57:16] [INFO] [src.task.nnd_b2_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-10 13:57:16] [INFO] [src.task.nnd_b2_task.execute_sequence] Exiting NNDB2 Task Sequence
+[2025-12-10 13:57:16] [INFO] [src.runner.runner.run] Ending Task: NND B2 Task
+[2025-12-10 13:57:16] [INFO] [src.runner.runner.run] Starting Task: Rollpress Task
+[2025-12-10 13:57:16] [INFO] [src.task.rollpress_task.execute_sequence] Executing Rollpress Task Sequence
+[2025-12-10 13:57:16] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:57:17] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-21 01:03:01
+[2025-12-10 13:57:17] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: RP production report
+[2025-12-10 13:57:17] [DEBUG] [src.task.rollpress_task._sequence] Fetched Email Data: RP production report
+[2025-12-10 13:57:17] [INFO] [src.task.rollpress_task._sequence] 1. Email fetched with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:57:17] [DEBUG] [src.task.rollpress_task._sequence] Transformed JSON Data: 2025-11-21 01:03:01
+[2025-12-10 13:57:17] [INFO] [src.task.rollpress_task._sequence] 2. JSON data transformed with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:57:17] [DEBUG] [src.task.rollpress_task._sequence] Loaded Existing Data: 2025-11-21 01:03:01
+[2025-12-10 13:57:17] [INFO] [src.task.rollpress_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-11-21 01:03:01
+[2025-12-10 13:57:17] [DEBUG] [src.task.rollpress_task._sequence] Is New Data Valid? : False
+[2025-12-10 13:57:17] [INFO] [src.task.rollpress_task._sequence] 4. Data validation result: No valid new data
+[2025-12-10 13:57:17] [DEBUG] [src.task.rollpress_task._sequence] Generated Report: {'rollpress': '🔄 𝗥𝗢𝗟𝗟𝗣𝗥𝗘𝗦𝗦 (JF2)\n\nCathode: 52193 (target: 0, +52193)\n\nAnode: 55343 (target: 0, +55343)\nDaily Target: 69100 (-13757)'}
+[2025-12-10 13:57:17] [INFO] [src.task.rollpress_task._sequence] 5. Report formatted successfully.
+[2025-12-10 13:57:17] [DEBUG] [src.task.rollpress_task._sequence] Saved new JSON data for future comparisons.
+[2025-12-10 13:57:17] [INFO] [src.task.rollpress_task._sequence] 6. New JSON data saved successfully.
+[2025-12-10 13:57:29] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] Sent messages to 1/1 chatrooms
+[2025-12-10 13:57:29] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-10 13:57:29] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk window: 김지희 (Jihee Kim)
+[2025-12-10 13:57:30] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing window: Integrated Search
+[2025-12-10 13:57:30] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 KakaoTalk windows
+[2025-12-10 13:57:31] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_message] KakaoTalk cleanup completed
+[2025-12-10 13:57:31] [INFO] [src.task.rollpress_task._sequence] 7. Kakao messages sent successfully.
+[2025-12-10 13:57:31] [INFO] [src.task.rollpress_task.execute_sequence] Exiting Rollpress Task Sequence
+[2025-12-10 13:57:31] [INFO] [src.runner.runner.run] Ending Task: Rollpress Task
+[2025-12-10 13:57:31] [INFO] [src.runner.runner.run] Starting Task: Bobbin Task
+[2025-12-10 13:57:31] [INFO] [src.task.bobbin_task.execute_sequence] Executing Bobbin Task Sequence
+[2025-12-10 13:57:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:57:32] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 13:55:04
+[2025-12-10 13:57:32] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Stocker Status — 2025-12-10 13:55:01
+[2025-12-10 13:57:32] [DEBUG] [src.task.bobbin_task._sequence] Fetched Email Data: Stocker Status — 2025-12-10 13:55:01
+[2025-12-10 13:57:32] [INFO] [src.task.bobbin_task._sequence] 1. Email fetched with timestamp: 2025-12-10 13:55:04
+[2025-12-10 13:57:32] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for bobbin: 2025-12-10 13:55:04
+[2025-12-10 13:57:32] [INFO] [src.task.bobbin_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-10 13:57:32] [INFO] [src.task.bobbin_task.execute_sequence] Exiting Bobbin Task Sequence
+[2025-12-10 13:57:32] [INFO] [src.runner.runner.run] Ending Task: Bobbin Task
+[2025-12-10 13:57:32] [INFO] [src.runner.runner.run] Starting Task: Coater B1 Task
+[2025-12-10 13:57:32] [INFO] [src.task.coater_b1_task.execute_sequence] Executing Coater B1 Task Sequence
+[2025-12-10 13:57:32] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:57:34] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 13:55:06
+[2025-12-10 13:57:34] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Coater1 Report - 2025-12-10 13:55:01
+[2025-12-10 13:57:34] [DEBUG] [src.task.coater_b1_task._sequence] Fetched Email Data: Coater1 Report - 2025-12-10 13:55:01
+[2025-12-10 13:57:34] [INFO] [src.task.coater_b1_task._sequence] 1. Email fetched with timestamp: 2025-12-10 13:55:06
+[2025-12-10 13:57:34] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for coater_b1: 2025-12-10 13:55:06
+[2025-12-10 13:57:34] [INFO] [src.task.coater_b1_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-10 13:57:34] [INFO] [src.task.coater_b1_task.execute_sequence] Exiting Coater B1 Task Sequence
+[2025-12-10 13:57:34] [INFO] [src.runner.runner.run] Ending Task: Coater B1 Task
+[2025-12-10 13:57:34] [INFO] [src.runner.runner.run] Starting Task: Coater B2 Task
+[2025-12-10 13:57:34] [INFO] [src.task.coater_b2_task.execute_sequence] Executing Coater B2 Task Sequence
+[2025-12-10 13:57:34] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-12-10 13:57:35] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-12-10 13:55:08
+[2025-12-10 13:57:35] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: Coater2 Report — 2025-12-10 13:55:01
+[2025-12-10 13:57:35] [DEBUG] [src.task.coater_b2_task._sequence] Fetched Email Data: Coater2 Report — 2025-12-10 13:55:01
+[2025-12-10 13:57:35] [INFO] [src.task.coater_b2_task._sequence] 1. Email fetched with timestamp: 2025-12-10 13:55:08
+[2025-12-10 13:57:35] [INFO] [src.services.file_handler.processed_email_handler.is_email_processed] Email already processed for coater_b2: 2025-12-10 13:55:08
+[2025-12-10 13:57:35] [INFO] [src.task.coater_b2_task._sequence] Email already processed. Skipping to avoid duplicates.
+[2025-12-10 13:57:35] [INFO] [src.task.coater_b2_task.execute_sequence] Exiting Coater B2 Task Sequence
+[2025-12-10 13:57:35] [INFO] [src.runner.runner.run] Ending Task: Coater B2 Task
+[2025-12-10 13:57:35] [INFO] [src.runner.runner.run] *********** App Finished **********

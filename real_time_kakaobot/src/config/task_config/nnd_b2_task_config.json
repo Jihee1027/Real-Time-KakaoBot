@@ -1,0 +1,9 @@
+{
+    "num_equipment" : 6,
+    "total_target" : 181600,
+    "email_subject" : "[Auto] Notching Summary",
+    "file_path" : "src/previous_json/nnd_b2_data.json",
+    "cathode_chatroom_list" : ["Cathode/NND/ESMI2"],
+    "anode_chatroom_list" : ["Anode/NND/ESMI2"],
+    "total_chatroom_list" : ["LGESMI NND MESSAGE"]
+}

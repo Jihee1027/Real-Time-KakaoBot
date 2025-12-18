@@ -1,0 +1,18 @@
+{
+  "cathode": [],
+  "anode": [
+    {
+      "lot_id": "8ELG54NA06",
+      "line_name": "S8)Assy #05",
+      "equipment_name": "NND (A) #7",
+      "prod_name": "Anode Notched Pancake ECE1592F1-01-E00 1592 P A",
+      "prod_id": "ANPAN2761A",
+      "model_id": "ECE1592F1-01-E00",
+      "wip_date": "2025-12-16 11:20",
+      "shop_name": "MI2_A(ESS)",
+      "plant_name": "MI ESS 조립/활성화/Pack"
+    }
+  ],
+  "timestamp": "2025-12-16T15:43:12.707126",
+  "total": 1
+}

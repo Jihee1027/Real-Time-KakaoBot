@@ -1,0 +1,8 @@
+{
+    "total_target" : 26500,
+    "email_subject" : "Coater2 Report",
+    "file_path" : "src/previous_json/coater_b2_data.json",
+    "cathode_chatroom_list" : ["김지희 (Jihee Kim)"],
+    "anode_chatroom_list" : ["김지희 (Jihee Kim)"],
+    "total_chatroom_list" : ["김지희 (Jihee Kim)"]
+}

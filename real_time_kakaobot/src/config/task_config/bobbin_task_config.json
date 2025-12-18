@@ -1,0 +1,6 @@
+{
+    "email_subject" : "Stocker status",
+    "file_path" : "src/previous_json/bobbin_data.json",
+    "cathode_chatroom_list" : ["Cathode/NND/ESMI2"],
+    "anode_chatroom_list" : ["Anode/NND/ESMI2"]
+}

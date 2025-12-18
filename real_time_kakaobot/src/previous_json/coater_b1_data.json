@@ -1,0 +1,14 @@
+{
+    "type": "Coating-B2",
+    "timestamp": "2025-12-17 21:55:01",
+    "data": [
+        {
+            "equipment": "Coating (C) #01",
+            "quantity": 0,
+            "target": 0,
+            "daily_target": 0,
+            "project_name": "E71A-501"
+        }
+    ],
+    "email_timestamp": "2025-12-17 07:55:06"
+}

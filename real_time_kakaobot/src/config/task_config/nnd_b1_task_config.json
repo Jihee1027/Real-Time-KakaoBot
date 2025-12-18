@@ -1,0 +1,9 @@
+{
+    "num_equipment" : 6,
+    "total_target" : 26500,
+    "email_subject" : "NND B1 production report",
+    "file_path" : "src/previous_json/nnd_b1_data.json",
+    "cathode_chatroom_list" : ["김지희 (Jihee Kim)"],
+    "anode_chatroom_list" : ["김지희 (Jihee Kim)"],
+    "total_chatroom_list" : ["김지희 (Jihee Kim)"]
+}

@@ -1,0 +1,35 @@
+{
+    "type": "Coating-B2",
+    "timestamp": "2025-12-11 12:55:01",
+    "data": [
+        {
+            "equipment": "Coating (C) #03",
+            "quantity": 232,
+            "target": 491,
+            "daily_target": 1993,
+            "project_name": "JF2S"
+        },
+        {
+            "equipment": "Coating (C) #04",
+            "quantity": 9275,
+            "target": 8540,
+            "daily_target": 34639,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "Coating (A) #03",
+            "quantity": 10634,
+            "target": 9613,
+            "daily_target": 38994,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "Coating (A) #04",
+            "quantity": 11270,
+            "target": 9613,
+            "daily_target": 38994,
+            "project_name": "JF2"
+        }
+    ],
+    "email_timestamp": "2025-12-11 12:55:08"
+}

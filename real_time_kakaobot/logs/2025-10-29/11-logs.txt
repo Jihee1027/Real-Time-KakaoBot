@@ -1,0 +1,318 @@
+[2025-10-29 11:27:26] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:27:26] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:27:26] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:27:27] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:27:27] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:27:27] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:27:27] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:27:27] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29T02:56:07-04:00
+[2025-10-29 11:27:27] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:27:27] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:27:27] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:27:27] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd'}
+[2025-10-29 11:27:27] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataSaverService.save_json_data() got an unexpected keyword argument 'json_data'
+[2025-10-29 11:27:27] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:28:58] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:28:58] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:28:58] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:29:00] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:29:00] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:29:00] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:29:00] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:29:00] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29T02:56:07-04:00
+[2025-10-29 11:29:00] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:29:00] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:29:00] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:29:00] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd'}
+[2025-10-29 11:29:00] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:29:00] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:29:00] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:29:00] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:29:31] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:29:31] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:29:31] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:29:32] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:29:32] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:29:33] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:29:33] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:29:33] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:29:33] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:29:33] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:29:33] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:29:33] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd'}
+[2025-10-29 11:29:33] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:29:33] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:29:33] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:29:33] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:31:07] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:31:07] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:31:07] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:31:09] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:31:09] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:31:09] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:31:09] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:31:09] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Current Cathode Quantities: [0, 0, 3414, 2135, 0, 0] | Total: 5549
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Current Anode Quantities: [0, 0, 1560, 3412, 0, 0] | Total: 4972
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Previous Cathode Quantities: [0, 0, 3414, 2135, 0, 0] | Total: 5549
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Previous Anode Quantities: [0, 0, 1560, 3412, 0, 0] | Total: 4972
+[2025-10-29 11:31:09] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Target per Equipment: 2399
+[2025-10-29 11:31:09] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:31:09] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd'}
+[2025-10-29 11:31:09] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:31:09] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:31:09] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:31:09] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:32:35] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:32:35] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:32:35] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:32:36] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:32:36] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:32:36] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:32:36] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:32:36] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:32:36] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:32:36] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:32:36] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:32:36] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'anode_quantity': [0, 0, 1560, 3412, 0, 0], 'cathode_total_quantity': 5549, 'anode_total_quantity': 4972, 'prev_cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 3412, 0, 0], 'prev_cathode_total_quantity': 5549, 'prev_anode_total_quantity': 4972, 'target_per_equipment': 2399}
+[2025-10-29 11:32:36] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:32:36] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd'}
+[2025-10-29 11:32:36] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:32:36] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:32:36] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:32:36] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:41:28] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:41:28] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:41:28] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:41:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:41:31] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:41:32] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:41:32] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:41:32] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:41:32] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:41:32] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:41:32] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:41:32] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'anode_quantity': [0, 0, 1560, 3412, 0, 0], 'cathode_total_quantity': 5549, 'anode_total_quantity': 4972, 'prev_cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 3412, 0, 0], 'prev_cathode_total_quantity': 5549, 'prev_anode_total_quantity': 4972, 'target_per_equipment': 2399}
+[2025-10-29 11:41:32] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:41:32] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd', 'total': 'asdasd'}
+[2025-10-29 11:41:32] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:41:32] [INFO] [src.task.nnd_b1_task._sequence] No new valid data to send. Kakao message not sent.
+[2025-10-29 11:41:32] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:41:32] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:41:32] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:41:46] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:41:47] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:41:47] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:41:49] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:41:49] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:41:49] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:41:49] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:41:49] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:41:49] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:41:49] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:41:49] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:41:49] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'anode_quantity': [0, 0, 1560, 3412, 0, 0], 'cathode_total_quantity': 5549, 'anode_total_quantity': 4972, 'prev_cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 3412, 0, 0], 'prev_cathode_total_quantity': 5549, 'prev_anode_total_quantity': 4972, 'target_per_equipment': 2399}
+[2025-10-29 11:41:49] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:41:49] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd', 'total': 'asdasd'}
+[2025-10-29 11:41:49] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:41:49] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> KakoSenderService.send_kakao_message() missing 1 required positional argument: 'self'
+[2025-10-29 11:41:49] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:42:03] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:42:03] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:42:03] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:42:04] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:42:04] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:42:05] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:42:05] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:42:05] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:42:05] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:42:05] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:42:05] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:42:05] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'anode_quantity': [0, 0, 1560, 3412, 0, 0], 'cathode_total_quantity': 5549, 'anode_total_quantity': 4972, 'prev_cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 3412, 0, 0], 'prev_cathode_total_quantity': 5549, 'prev_anode_total_quantity': 4972, 'target_per_equipment': 2399}
+[2025-10-29 11:42:05] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:42:05] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd', 'total': 'asdasd'}
+[2025-10-29 11:42:05] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:42:05] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:42:05] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:42:05] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:42:25] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:42:25] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:42:25] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:42:27] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 10:56:07
+[2025-10-29 11:42:27] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:42:27] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:42:27] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 10:56:07
+[2025-10-29 11:42:27] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:42:27] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:42:27] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:42:27] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:42:27] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'anode_quantity': [0, 0, 1560, 3412, 0, 0], 'cathode_total_quantity': 5549, 'anode_total_quantity': 4972, 'prev_cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 3412, 0, 0], 'prev_cathode_total_quantity': 5549, 'prev_anode_total_quantity': 4972, 'target_per_equipment': 2399}
+[2025-10-29 11:42:27] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:42:27] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd', 'total': 'asdasd'}
+[2025-10-29 11:42:27] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:42:27] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:42:27] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:42:27] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:44:00] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:44:00] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:44:00] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:44:02] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Formatting NND B1 Report
+[2025-10-29 11:44:02] [INFO] [src.services.data_formatter.data_formatter_service.format_nnd_b1_report] Successfully formatted NND B1 report
+[2025-10-29 11:44:02] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:44:02] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:44:02] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:44:58] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:44:58] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:44:58] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:45:00] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:45:00] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:45:00] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:45:37] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:45:37] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:45:37] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:45:39] [INFO] [src.task.nnd_b1_task._sequence] Email fetched with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:45:39] [INFO] [src.task.nnd_b1_task._sequence] JSON data transformed with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:45:39] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:45:39] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:45:39] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:46:21] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:46:21] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:46:21] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:46:23] [INFO] [src.task.nnd_b1_task._sequence] Email fetched with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:46:23] [INFO] [src.task.nnd_b1_task._sequence] JSON data transformed with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:46:23] [INFO] [src.task.nnd_b1_task._sequence] Existing JSON data loaded with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:46:23] [INFO] [src.task.nnd_b1_task._sequence] Data validation result: No valid new data
+[2025-10-29 11:46:23] [INFO] [src.task.nnd_b1_task._sequence] Report formatted successfully.
+[2025-10-29 11:46:23] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:46:23] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:46:23] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:46:57] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:46:57] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:46:57] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] Email fetched with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] JSON data transformed with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] Existing JSON data loaded with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] Data validation result: No valid new data
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] Report formatted successfully.
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] New JSON data saved successfully.
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task._sequence] Kakao messages sent successfully.
+[2025-10-29 11:46:59] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:46:59] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:46:59] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:47:08] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:47:08] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:47:08] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task._sequence] Email fetched with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task._sequence] JSON data transformed with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task._sequence] Existing JSON data loaded with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task._sequence] Data validation result: No valid new data
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task._sequence] Report formatted successfully.
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task._sequence] New JSON data saved successfully.
+[2025-10-29 11:47:10] [WARNING] [src.task.nnd_b1_task._sequence] No new valid data to send. Kakao message not sent.
+[2025-10-29 11:47:10] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:47:10] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:47:10] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:47:58] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:47:58] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:47:58] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task._sequence] 1. Email fetched with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task._sequence] 2. JSON data transformed with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task._sequence] 4. Data validation result: No valid new data
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task._sequence] 5. Report formatted successfully.
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task._sequence] 6. New JSON data saved successfully.
+[2025-10-29 11:48:00] [WARNING] [src.task.nnd_b1_task._sequence] No new valid data to send. Kakao message not sent.
+[2025-10-29 11:48:00] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:48:00] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:48:00] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:55:05] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:55:05] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:55:05] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:55:05] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataFetchService Error : Failed to fetch email data -> EmailFetcher : Error getting email -> 'dict' object has no attribute 'server'
+[2025-10-29 11:55:05] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:55:28] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:55:28] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:55:28] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:55:28] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataFetchService Error : Failed to fetch email data -> EmailFetcher : Error getting email -> 'dict' object has no attribute 'server'
+[2025-10-29 11:55:28] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:56:37] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:56:37] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:56:37] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:56:37] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataFetchService Error : Failed to fetch email data -> EmailFetcher : Error getting email -> 'dict' object has no attribute 'server'
+[2025-10-29 11:56:37] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:56:45] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:56:45] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:56:45] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:56:45] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataFetchService Error : Failed to fetch email data -> EmailFetcher : Error getting email -> 'dict' object has no attribute 'server'
+[2025-10-29 11:56:45] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:57:22] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:57:22] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:57:22] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:57:22] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'server': 'lgesmivisionautomated@gmail.com', 'email': 'nuwm bbco vmso lngs', 'password': 'imap.gmail.com'}
+[2025-10-29 11:57:22] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataFetchService Error : Failed to fetch email data -> EmailFetcher : Error getting email -> 'dict' object has no attribute 'server'
+[2025-10-29 11:57:22] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:58:01] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:58:01] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:58:01] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:58:01] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-10-29 11:58:01] [ERROR] [src.runner.runner.run] Skipping task NND B1 Task due to
+-> NNDB1Task Error : Error during execute_sequence -> DataFetchService Error : Failed to fetch email data -> EmailFetcher : Error getting email -> 'dict' object has no attribute 'server'
+[2025-10-29 11:58:01] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:58:41] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:58:41] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:58:41] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:58:41] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-10-29 11:58:43] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 11:56:07
+[2025-10-29 11:58:43] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:58:43] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 1. Email fetched with timestamp: 2025-10-29 11:56:07
+[2025-10-29 11:58:43] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 11:56:07
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 2. JSON data transformed with timestamp: 2025-10-29 11:56:07
+[2025-10-29 11:58:43] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 10:56:07
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-10-29 10:56:07
+[2025-10-29 11:58:43] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : True
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 4. Data validation result: Valid new data found
+[2025-10-29 11:58:43] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:58:43] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3845, 2566, 0, 0], 'anode_quantity': [0, 0, 1560, 4365, 0, 0], 'cathode_total_quantity': 6411, 'anode_total_quantity': 5925, 'prev_cathode_quantity': [0, 0, 3414, 2135, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 3412, 0, 0], 'prev_cathode_total_quantity': 5549, 'prev_anode_total_quantity': 4972, 'target_per_equipment': 2879}
+[2025-10-29 11:58:43] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd', 'total': 'asdasd'}
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 5. Report formatted successfully.
+[2025-10-29 11:58:43] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 6. New JSON data saved successfully.
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task._sequence] 7. Kakao messages sent successfully.
+[2025-10-29 11:58:43] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:58:43] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:58:43] [INFO] [src.runner.runner.run] *********** App Finished **********
+[2025-10-29 11:59:43] [INFO] [src.runner.runner.run] ************ App Starting **********
+[2025-10-29 11:59:43] [INFO] [src.runner.runner.run] Starting Task: NND B1 Task
+[2025-10-29 11:59:43] [INFO] [src.task.nnd_b1_task.execute_sequence] Executing NNDB1 Task Sequence
+[2025-10-29 11:59:43] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-10-29 11:59:44] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-10-29 11:56:07
+[2025-10-29 11:59:44] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-10-29 11:59:44] [DEBUG] [src.task.nnd_b1_task._sequence] Fetched Email Data: NND B1 production report
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task._sequence] 1. Email fetched with timestamp: 2025-10-29 11:56:07
+[2025-10-29 11:59:44] [DEBUG] [src.task.nnd_b1_task._sequence] Transformed JSON Data: 2025-10-29 11:56:07
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task._sequence] 2. JSON data transformed with timestamp: 2025-10-29 11:56:07
+[2025-10-29 11:59:44] [DEBUG] [src.task.nnd_b1_task._sequence] Loaded Existing Data: 2025-10-29 11:56:07
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task._sequence] 3. Existing JSON data loaded with timestamp: 2025-10-29 11:56:07
+[2025-10-29 11:59:44] [DEBUG] [src.task.nnd_b1_task._sequence] Is New Data Valid? : False
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task._sequence] 4. Data validation result: No valid new data
+[2025-10-29 11:59:44] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-10-29 11:59:44] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 3845, 2566, 0, 0], 'anode_quantity': [0, 0, 1560, 4365, 0, 0], 'cathode_total_quantity': 6411, 'anode_total_quantity': 5925, 'prev_cathode_quantity': [0, 0, 3845, 2566, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 4365, 0, 0], 'prev_cathode_total_quantity': 6411, 'prev_anode_total_quantity': 5925, 'target_per_equipment': 2879}
+[2025-10-29 11:59:44] [DEBUG] [src.task.nnd_b1_task._sequence] Generated Report: {'cathode': 'sdasd', 'anode': 'asdasd', 'total': 'asdasd'}
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task._sequence] 5. Report formatted successfully.
+[2025-10-29 11:59:44] [DEBUG] [src.task.nnd_b1_task._sequence] Saved new JSON data for future comparisons.
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task._sequence] 6. New JSON data saved successfully.
+[2025-10-29 11:59:44] [WARNING] [src.task.nnd_b1_task._sequence] No new valid data to send. Kakao message not sent.
+[2025-10-29 11:59:44] [INFO] [src.task.nnd_b1_task.execute_sequence] Exiting NNDB1 Task Sequence
+[2025-10-29 11:59:44] [INFO] [src.runner.runner.run] Ending Task: NND B1 Task
+[2025-10-29 11:59:44] [INFO] [src.runner.runner.run] *********** App Finished **********

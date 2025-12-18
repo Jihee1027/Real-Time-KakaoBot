@@ -1,0 +1,107 @@
+{
+    "type": "NND-B2",
+    "timestamp": "2025-12-17 16:56:11",
+    "cathode_current_target": 31672,
+    "anode_current_target": 31672,
+    "cathode_daily_target": 69100,
+    "anode_daily_target": 69100,
+    "data": [
+        {
+            "equipment": "NND (C) #01",
+            "quantity": 4695,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #02",
+            "quantity": 4717,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #03",
+            "quantity": 3726,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #04",
+            "quantity": 6724,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #05",
+            "quantity": 2852,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #06",
+            "quantity": 5410,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #07",
+            "quantity": 4179,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #08",
+            "quantity": 4183,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #01",
+            "quantity": 4977,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #02",
+            "quantity": 4050,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #03",
+            "quantity": 3559,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #04",
+            "quantity": 4084,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #05",
+            "quantity": 4056,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #06",
+            "quantity": 6151,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #07",
+            "quantity": 5320,
+            "target": 3959,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #08",
+            "quantity": 4161,
+            "target": 3959,
+            "project_name": null
+        }
+    ],
+    "email_timestamp": "2025-12-17 16:56:11"
+}

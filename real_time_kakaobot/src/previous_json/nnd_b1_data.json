@@ -1,0 +1,59 @@
+{
+    "type": "NND-B1",
+    "timestamp": "2025-12-17 21:56:01",
+    "cathode_current_target": 46070,
+    "anode_current_target": 46070,
+    "cathoe_daily_target": 69100,
+    "anode_daily_target": 69100,
+    "data": [
+        {
+            "equipment": "NND (C) #01",
+            "quantity": 0,
+            "target": 5758,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #02",
+            "quantity": 0,
+            "target": 5758,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (C) #03",
+            "quantity": 113,
+            "target": 5758,
+            "project_name": "E71A-501"
+        },
+        {
+            "equipment": "NND (C) #04",
+            "quantity": 0,
+            "target": 5758,
+            "project_name": "E71A-501"
+        },
+        {
+            "equipment": "NND (A) #01",
+            "quantity": 0,
+            "target": 5758,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #02",
+            "quantity": 0,
+            "target": 5758,
+            "project_name": null
+        },
+        {
+            "equipment": "NND (A) #03",
+            "quantity": 1024,
+            "target": 5758,
+            "project_name": "E71A-501"
+        },
+        {
+            "equipment": "NND (A) #04",
+            "quantity": 1032,
+            "target": 5758,
+            "project_name": "E71A-501"
+        }
+    ],
+    "email_timestamp": "2025-12-17 07:56:07"
+}

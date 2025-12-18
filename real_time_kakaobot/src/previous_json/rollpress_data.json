@@ -1,0 +1,83 @@
+{
+    "type": "RP",
+    "timestamp": "2025-12-17 16:56:04",
+    "cathode_current_target": 31670,
+    "anode_current_target": 31670,
+    "cathoe_daily_target": 69100,
+    "anode_daily_target": 69100,
+    "data": [
+        {
+            "equipment": "ROL(C) #1",
+            "quantity": 0,
+            "target": -1,
+            "project_name": null
+        },
+        {
+            "equipment": "ROL(C) #2",
+            "quantity": 6628,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(C) #3",
+            "quantity": 5638,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(C) #4",
+            "quantity": 3484,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(C) #5",
+            "quantity": 5799,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(C) #6",
+            "quantity": 6520,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(A) #1",
+            "quantity": 9520,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(A) #2",
+            "quantity": 8914,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(A) #3",
+            "quantity": 6227,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(A) #4",
+            "quantity": 0,
+            "target": -1,
+            "project_name": null
+        },
+        {
+            "equipment": "ROL(A) #5",
+            "quantity": 7380,
+            "target": -1,
+            "project_name": "JF2"
+        },
+        {
+            "equipment": "ROL(A) #06",
+            "quantity": 3635,
+            "target": -1,
+            "project_name": "JF2"
+        }
+    ],
+    "email_timestamp": "2025-12-17 16:56:07"
+}

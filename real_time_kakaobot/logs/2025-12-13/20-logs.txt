@@ -1,0 +1,11 @@
+[2025-12-13 20:04:48] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 3279268: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-13 20:11:04] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 5964460: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-13 20:12:52] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 5179420: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-13 20:15:25] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 2231140: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-13 20:15:26] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 2099968: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-13 20:18:08] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-13 20:18:09] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed: 김지희 (Jihee Kim)
+[2025-12-13 20:18:09] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 windows
+[2025-12-13 20:21:08] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-13 20:21:08] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed: Integrated Search
+[2025-12-13 20:21:08] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 windows

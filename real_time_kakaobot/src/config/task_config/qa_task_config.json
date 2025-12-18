@@ -1,0 +1,6 @@
+{
+    "email_subject": "QA Sample Lot",
+    "file_path": "src/previous_json/qa_items.json",
+    "cathode_chatroom_list": ["Cathode/NND/ESMI2"],
+    "anode_chatroom_list": ["Anode/NND/ESMI2"]
+}

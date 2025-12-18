@@ -1,0 +1,6 @@
+{
+    "total_target" : 134600,
+    "email_subject" : "RP production report",
+    "file_path" : "src/previous_json/rollpress_data.json",
+    "total_chatroom_list" : ["LGESMI NND MESSAGE"]
+}

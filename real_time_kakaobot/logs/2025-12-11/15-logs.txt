@@ -1,0 +1,127 @@
+[2025-12-11 15:05:38] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-11 15:05:54] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved slave2_photo.jpeg
+[2025-12-11 15:05:55] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved inspection_result.jpeg
+[2025-12-11 15:05:56] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Master] Saved slave1_photo.jpeg
+[2025-12-11 15:05:56] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-11 15:05:59] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 15:06:30] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped
+[2025-12-11 15:06:32] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-11 15:06:48] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave2_photo.jpeg
+[2025-12-11 15:06:48] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved inspection_result.jpeg
+[2025-12-11 15:06:49] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1_photo.jpeg
+[2025-12-11 15:06:49] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-11 15:06:52] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 15:09:10] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-11 15:09:10] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-11 15:09:10] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: Windows PowerShell
+[2025-12-11 15:09:10] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] No KakaoTalk windows found to close
+[2025-12-11 15:09:10] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-11 15:09:10] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-11 15:09:10] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave2_photo.jpeg
+[2025-12-11 15:09:10] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: inspection_result.jpeg
+[2025-12-11 15:09:10] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1_photo.jpeg
+[2025-12-11 15:09:10] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-11 15:09:10] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-11 15:11:56] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave2_photo.jpeg
+[2025-12-11 15:11:56] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved inspection_result.jpeg
+[2025-12-11 15:11:57] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1_photo.jpeg
+[2025-12-11 15:11:57] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-11 15:12:00] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-11 15:14:18] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-11 15:14:18] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-11 15:14:18] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: Windows PowerShell
+[2025-12-11 15:14:18] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] No KakaoTalk windows found to close
+[2025-12-11 15:14:19] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-11 15:14:19] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-11 15:14:19] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave2_photo.jpeg
+[2025-12-11 15:14:19] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: inspection_result.jpeg
+[2025-12-11 15:14:19] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1_photo.jpeg
+[2025-12-11 15:14:19] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-11 15:14:19] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-12 15:52:50] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 15:52:53] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave2_photo.jpeg
+[2025-12-12 15:52:53] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave1_photo.jpeg
+[2025-12-12 15:52:53] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\inspection_result.jpeg
+[2025-12-12 15:52:53] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 0 sent, 3 failed
+[2025-12-12 15:55:26] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 15:55:29] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave2_photo.jpeg
+[2025-12-12 15:55:29] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave1_photo.jpeg
+[2025-12-12 15:55:29] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\inspection_result.jpeg
+[2025-12-12 15:55:29] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 0 sent, 3 failed
+[2025-12-12 16:03:02] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 16:03:05] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave2_photo.jpeg
+[2025-12-12 16:03:05] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave1_photo.jpeg
+[2025-12-12 16:03:05] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\inspection_result.jpeg
+[2025-12-12 16:03:05] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 0 sent, 3 failed
+[2025-12-12 16:05:33] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 16:05:36] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave2_photo.jpeg
+[2025-12-12 16:05:36] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\slave1_photo.jpeg
+[2025-12-12 16:05:36] [WARNING] [src.task.unloader_task.on_send_photo] File not found: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader2\inspection_result.jpeg
+[2025-12-12 16:05:36] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 0 sent, 3 failed
+[2025-12-12 16:07:37] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave2_photo.jpeg
+[2025-12-12 16:08:32] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1_photo.jpeg
+[2025-12-12 16:10:16] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved inspection_result.jpeg
+[2025-12-12 16:10:17] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 16:10:20] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-12 16:10:32] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 0/1 chatrooms
+[2025-12-12 16:10:32] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] No images sent - skipping cleanup to avoid closing wrong windows
+[2025-12-12 16:10:32] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-12 16:10:32] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave2_photo.jpeg
+[2025-12-12 16:10:33] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1_photo.jpeg
+[2025-12-12 16:10:33] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: inspection_result.jpeg
+[2025-12-12 16:10:33] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-12 16:10:33] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-12 16:17:36] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave2_photo.jpeg
+[2025-12-12 16:17:47] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1_photo.jpeg
+[2025-12-12 16:20:51] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved inspection_result.jpeg
+[2025-12-12 16:20:51] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 16:20:54] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-12 16:23:12] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-12 16:23:12] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-12 16:23:12] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: Windows PowerShell
+[2025-12-12 16:23:12] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] No KakaoTalk windows found to close
+[2025-12-12 16:23:13] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-12 16:23:13] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-12 16:23:13] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave2_photo.jpeg
+[2025-12-12 16:23:13] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1_photo.jpeg
+[2025-12-12 16:23:13] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: inspection_result.jpeg
+[2025-12-12 16:23:13] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-12 16:23:13] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-12 16:28:33] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave2_photo.jpeg
+[2025-12-12 16:29:15] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved slave1_photo.jpeg
+[2025-12-12 16:30:02] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader2] Saved inspection_result.jpeg
+[2025-12-12 16:30:02] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 16:30:05] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-12 16:32:23] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-12 16:32:24] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-12 16:32:24] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: Windows PowerShell
+[2025-12-12 16:32:24] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] No KakaoTalk windows found to close
+[2025-12-12 16:32:24] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-12 16:32:24] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-12 16:32:24] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave2_photo.jpeg
+[2025-12-12 16:32:24] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1_photo.jpeg
+[2025-12-12 16:32:24] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: inspection_result.jpeg
+[2025-12-12 16:32:24] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-12 16:32:24] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-12 16:52:16] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader3] Saved slave2_photo.jpeg
+[2025-12-12 16:52:16] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader3] Saved inspection_result.jpeg
+[2025-12-12 16:52:17] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader3] Saved slave1_photo.jpeg
+[2025-12-12 16:52:17] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 16:52:20] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-12 16:54:38] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-12 16:54:38] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Cleaning up - closing all KakaoTalk windows
+[2025-12-12 16:54:38] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Skipping non-KakaoTalk window: Windows PowerShell
+[2025-12-12 16:54:38] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] No KakaoTalk windows found to close
+[2025-12-12 16:54:38] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-12 16:54:38] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-12 16:54:38] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave2_photo.jpeg
+[2025-12-12 16:54:38] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: inspection_result.jpeg
+[2025-12-12 16:54:38] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1_photo.jpeg
+[2025-12-12 16:54:38] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk in ONE message
+[2025-12-12 16:54:38] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-12 17:02:42] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader3] Saved slave2_photo.jpeg
+[2025-12-12 17:02:42] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader3] Saved inspection_result.jpeg
+[2025-12-12 17:02:43] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader3] Saved slave1_photo.jpeg
+[2025-12-12 17:02:43] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-12 17:02:46] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-12 17:03:14] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped

@@ -1,0 +1,76 @@
+[2025-12-15 14:09:26] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-15 14:10:47] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader34] Saved full_master_image_12152025_141025.jpeg
+[2025-12-15 14:10:49] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader34] Saved slave1.jpeg
+[2025-12-15 14:10:49] [INFO] [src.task.unloader_task.on_send_photo] Sending 2 photos
+[2025-12-15 14:10:52] [INFO] [src.task.unloader_task.on_send_photo] 📤 Sending to KakaoTalk...
+[2025-12-15 14:10:52] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-15 14:11:28] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved full_master_image_12152025_141025.jpeg
+[2025-12-15 14:11:46] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved full_master_image_12152025_141114.jpeg
+[2025-12-15 14:11:49] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved slave1.jpeg
+[2025-12-15 14:11:49] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-15 14:11:52] [INFO] [src.task.unloader_task.on_send_photo] 📤 Sending to KakaoTalk...
+[2025-12-15 14:12:22] [WARNING] [src.services.kakao_sender.kakao_lock_manager.acquire] ⏱️ KakaoTalk lock timeout for: image_message (waited 30s)
+[2025-12-15 14:12:22] [ERROR] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Could not acquire KakaoTalk lock - another task is sending
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader35\2025-12\15\full_master_image_12152025_141025_141222.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader35\full_master_image_12152025_141025.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_141025.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader35\2025-12\15\full_master_image_12152025_141114_141222.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader35\full_master_image_12152025_141114.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_141114.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader35\2025-12\15\slave1_141222.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader35\slave1.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk
+[2025-12-15 14:12:22] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed
+[2025-12-15 14:12:32] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 7800286: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-15 14:12:32] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-15 14:12:32] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed: Integrated Search
+[2025-12-15 14:12:32] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 windows
+[2025-12-15 14:12:34] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-15 14:12:34] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-15 14:12:34] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-15 14:12:34] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader34\2025-12\15\full_master_image_12152025_141025_141234.jpeg
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader34\full_master_image_12152025_141025.jpeg
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_141025.jpeg
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader34\2025-12\15\slave1_141234.jpeg
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader34\slave1.jpeg
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 2 photos to KakaoTalk
+[2025-12-15 14:12:34] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 2 sent, 0 failed
+[2025-12-15 14:15:07] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped
+[2025-12-15 14:15:11] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-15 14:28:36] [INFO] [src.services.file_handler.flask_file_server.stop] Flask server stopped
+[2025-12-15 14:43:45] [INFO] [src.services.file_handler.flask_file_server.start] Flask server started in background thread on 100.72.68.126:5000
+[2025-12-15 14:45:41] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved full_master_image_12152025_144410.jpeg
+[2025-12-15 14:45:43] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved full_master_image_12152025_144517.jpeg
+[2025-12-15 14:45:46] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved slave1.jpeg
+[2025-12-15 14:45:46] [INFO] [src.task.unloader_task.on_send_photo] Sending 3 photos
+[2025-12-15 14:45:49] [INFO] [src.task.unloader_task.on_send_photo] 📤 Sending to KakaoTalk...
+[2025-12-15 14:45:49] [INFO] [src.services.kakao_sender.kakao_lock_manager.acquire] 🔒 KakaoTalk lock acquired by: image_message
+[2025-12-15 14:46:21] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved full_master_image_12152025_144608.jpeg
+[2025-12-15 14:46:22] [INFO] [src.services.file_handler.flask_file_server.upload_file] [Unloader35] Saved slave1.jpeg
+[2025-12-15 14:46:22] [INFO] [src.task.unloader_task.on_send_photo] Sending 2 photos
+[2025-12-15 14:46:25] [INFO] [src.task.unloader_task.on_send_photo] 📤 Sending to KakaoTalk...
+[2025-12-15 14:46:55] [WARNING] [src.services.kakao_sender.kakao_lock_manager.acquire] ⏱️ KakaoTalk lock timeout for: image_message (waited 30s)
+[2025-12-15 14:46:55] [ERROR] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Could not acquire KakaoTalk lock - another task is sending
+[2025-12-15 14:46:55] [ERROR] [src.task.unloader_task.on_send_photo] ❌ KakaoTalk send failed - files NOT backed up (will retry next batch)
+[2025-12-15 14:47:29] [WARNING] [src.services.kakao_sender.kakao_sender_service.safe_close_window] Failed to close window 4918156: (1400, 'PostMessage', 'Invalid window handle.')
+[2025-12-15 14:47:29] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-15 14:47:29] [DEBUG] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed: Integrated Search
+[2025-12-15 14:47:29] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closed 1 windows
+[2025-12-15 14:47:31] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] Sent images to 1/1 chatrooms
+[2025-12-15 14:47:31] [INFO] [src.services.kakao_sender.kakao_sender_service.close_all_kakao_windows] Closing KakaoTalk windows
+[2025-12-15 14:47:31] [INFO] [src.services.kakao_sender.kakao_sender_service.send_kakao_image] KakaoTalk cleanup completed after image sending
+[2025-12-15 14:47:31] [INFO] [src.services.kakao_sender.kakao_lock_manager.release] 🔓 KakaoTalk lock released by: image_message
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader35\2025-12\15\full_master_image_12152025_144410_144731.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader35\full_master_image_12152025_144410.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_144410.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader35\2025-12\15\full_master_image_12152025_144517_144731.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader35\full_master_image_12152025_144517.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: full_master_image_12152025_144517.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task._backup_file] ✅ Backup saved: C:\Users\CMIA41AS0001\Documents\BK_photos_Unloader\Unloader35\2025-12\15\slave1_144731.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task._backup_file] 🗑️  Deleted original: C:\Users\CMIA41AS0001\Pictures\Unloader_Pic\Unloader35\slave1.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task.on_send_photo] ✅ Backed up: slave1.jpeg
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task.on_send_photo] ✅ Sent 3 photos to KakaoTalk
+[2025-12-15 14:47:31] [INFO] [src.task.unloader_task.on_send_photo] Batch complete: 3 sent, 0 failed

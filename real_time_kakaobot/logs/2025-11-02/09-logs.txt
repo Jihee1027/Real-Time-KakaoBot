@@ -1,0 +1,34 @@
+[2025-11-02 09:18:07] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-11-02 09:18:07] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 1931, 979, 0, 0], 'anode_quantity': [0, 0, 1298, 3208, 0, 0], 'cathode_total_quantity': 2910, 'anode_total_quantity': 4506, 'prev_cathode_quantity': [0, 0, 3845, 2566, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 4365, 0, 0], 'prev_cathode_total_quantity': 6411, 'prev_anode_total_quantity': 5925, 'target_per_equipment': 6718}
+[2025-11-02 09:18:18] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] Formatting NND B1 Report with the following data:
+[2025-11-02 09:18:18] [DEBUG] [src.services.data_formatter.text_generator.report.nnd_b1_report_formatter.format_report] {'cathode_quantity': [0, 0, 1931, 979, 0, 0], 'anode_quantity': [0, 0, 1298, 3208, 0, 0], 'cathode_total_quantity': 2910, 'anode_total_quantity': 4506, 'prev_cathode_quantity': [0, 0, 3845, 2566, 0, 0], 'prev_anode_quantity': [0, 0, 1560, 4365, 0, 0], 'prev_cathode_total_quantity': 6411, 'prev_anode_total_quantity': 5925, 'target_per_equipment': 6718}
+[2025-11-02 09:49:25] [INFO] [__main__.execute_sequence] Executing NNDB1 Task Sequence
+[2025-11-02 09:49:25] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-11-02 09:49:27] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-02 08:56:06
+[2025-11-02 09:49:27] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-11-02 09:49:28] [DEBUG] [__main__._sequence] Fetched Email Data: NND B1 production report
+[2025-11-02 09:49:28] [INFO] [__main__._sequence] 1. Email fetched with timestamp: 2025-11-02 08:56:06
+[2025-11-02 09:49:28] [DEBUG] [__main__._sequence] Transformed JSON Data: 2025-11-02 08:56:06
+[2025-11-02 09:49:28] [INFO] [__main__._sequence] 2. JSON data transformed with timestamp: 2025-11-02 08:56:06
+[2025-11-02 09:49:28] [DEBUG] [__main__._sequence] Loaded Existing Data: 2025-11-01 19:56:07
+[2025-11-02 09:49:28] [INFO] [__main__._sequence] 3. Existing JSON data loaded with timestamp: 2025-11-01 19:56:07
+[2025-11-02 09:49:28] [DEBUG] [__main__._sequence] Is New Data Valid? : True
+[2025-11-02 09:49:28] [INFO] [__main__._sequence] 4. Data validation result: Valid new data found
+[2025-11-02 09:49:52] [INFO] [__main__.execute_sequence] Executing NNDB1 Task Sequence
+[2025-11-02 09:49:52] [DEBUG] [src.services.data_fetcher.sources.email_fetcher._load_config] EmailFetcher configuration loaded: {'email': 'lgesmivisionautomated@gmail.com', 'password': 'nuwm bbco vmso lngs', 'server': 'imap.gmail.com'}
+[2025-11-02 09:49:54] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] msg.date : 2025-11-02 08:56:06
+[2025-11-02 09:49:54] [DEBUG] [src.services.data_fetcher.sources.email_fetcher.get_email_by_subject] Email fetched with subject: NND B1 production report
+[2025-11-02 09:49:55] [DEBUG] [__main__._sequence] Fetched Email Data: NND B1 production report
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 1. Email fetched with timestamp: 2025-11-02 08:56:06
+[2025-11-02 09:49:55] [DEBUG] [__main__._sequence] Transformed JSON Data: 2025-11-02 08:56:06
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 2. JSON data transformed with timestamp: 2025-11-02 08:56:06
+[2025-11-02 09:49:55] [DEBUG] [__main__._sequence] Loaded Existing Data: 2025-11-01 19:56:07
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 3. Existing JSON data loaded with timestamp: 2025-11-01 19:56:07
+[2025-11-02 09:49:55] [DEBUG] [__main__._sequence] Is New Data Valid? : True
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 4. Data validation result: Valid new data found
+[2025-11-02 09:49:55] [DEBUG] [__main__._sequence] Generated Report: {'cathode': '2025-11-02 08:56:06\n\n📊𝗠𝗜𝟭 𝗡𝗡𝗗\n\nCathode\n𝗡𝗡𝗗 (𝗖)#03  331 (2159, -1828)\n↑-1600 since last hour\n\n𝗡𝗡𝗗 (𝗖)#04  290 (2159, -1869)\n↑-689 since last hour\n\nTotal Cathode: 621 (target: 4318)\nCathode daily Target: 34550', 'anode': '2025-11-02 08:56:06\n\n📊𝗠𝗜𝟭 𝗡𝗡𝗗\n\nAnode\n𝗡𝗡𝗗 (𝗔)#03  0 (2159, -2159)\n↑-1298 since last hour\n\n𝗡𝗡𝗗 (𝗔)#04  0 (2159, -2159)\n↑-3208 since last hour\n\nTotal Anode: 0 (target: 4318)\nAnode daily Target: 34550', 'total': '2025-11-02 08:56:06\n\n📊𝗠𝗜𝟭 𝗡𝗡𝗗\n\nCathode\n𝗡𝗡𝗗 (𝗖)#03  331 (2159, -1828)\n↑-1600 since last hour\n\n𝗡𝗡𝗗 (𝗖)#04  290 (2159, -1869)\n↑-689 since last hour\n\nTotal Cathode: 621 (target: 4318)\nCathode daily Target: 34550\n\nAnode\n𝗡𝗡𝗗 (𝗔)#03  0 (2159, -2159)\n↑-1298 since last hour\n\n𝗡𝗡𝗗 (𝗔)#04  0 (2159, -2159)\n↑-3208 since last hour\n\nTotal Anode: 0 (target: 4318)\nAnode daily Target: 34550'}
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 5. Report formatted successfully.
+[2025-11-02 09:49:55] [DEBUG] [__main__._sequence] Saved new JSON data for future comparisons.
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 6. New JSON data saved successfully.
+[2025-11-02 09:49:55] [INFO] [__main__._sequence] 7. Kakao messages sent successfully.
+[2025-11-02 09:49:55] [INFO] [__main__.execute_sequence] Exiting NNDB1 Task Sequence
